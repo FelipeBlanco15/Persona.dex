@@ -1,0 +1,84 @@
+[
+  {"id": 1, "name": "Houri", "name_ocidental": "Fury", "game": "Persona 1", "arcana": "Magician", "level": 8, "user": "Não informado"},
+  {"id": 2, "name": "Urvashi", "name_ocidental": "Ixl", "game": "Persona 1", "arcana": "Magician", "level": 14, "user": "Não informado"},
+  {"id": 3, "name": "Cu Chulainn", "name_ocidental": "Lance", "game": "Persona 1", "arcana": "Magician", "level": 28, "user": "Não informado"},
+  {"id": 4, "name": "Hermod", "name_ocidental": "Hellion", "game": "Persona 1", "arcana": "Magician", "level": 35, "user": "Não informado"},
+  {"id": 5, "name": "Varuna", "name_ocidental": "Vora", "game": "Persona 1", "arcana": "Magician", "level": 47, "user": "Não informado"},
+  {"id": 6, "name": "Frey", "name_ocidental": "Flare", "game": "Persona 1", "arcana": "Magician", "level": 59, "user": "Não informado"},
+  {"id": 7, "name": "Hanuman", "name_ocidental": "Hannu", "game": "Persona 1", "arcana": "Magician", "level": 68, "user": "Não informado"},
+  {"id": 8, "name": "Ildanach", "name_ocidental": "Ieuda", "game": "Persona 1", "arcana": "Magician", "level": 80, "user": "Não informado"},
+
+  {"id": 9, "name": "Maso", "name_ocidental": "Maria", "game": "Persona 1", "arcana": "Priestess", "level": 5, "user": "Persona inicial de Maki Sonomura"},
+  {"id": 10, "name": "Ame no Uzume", "name_ocidental": "Virgo", "game": "Persona 1", "arcana": "Priestess", "level": 11, "user": "Não informado"},
+  {"id": 11, "name": "Sati", "name_ocidental": "Crosscut", "game": "Persona 1", "arcana": "Priestess", "level": 18, "user": "Não informado"},
+  {"id": 12, "name": "Hathor", "name_ocidental": "Deva", "game": "Persona 1", "arcana": "Priestess", "level": 29, "user": "Não informado"},
+  {"id": 13, "name": "Urdr", "name_ocidental": "Wals", "game": "Persona 1", "arcana": "Priestess", "level": 37, "user": "Não informado"},
+  {"id": 14, "name": "Tensen Nyannyan", "name_ocidental": "Vixen", "game": "Persona 1", "arcana": "Priestess", "level": 46, "user": "Não informado"},
+  {"id": 15, "name": "Usas", "name_ocidental": "Chatz", "game": "Persona 1", "arcana": "Priestess", "level": 53, "user": "Não informado"},
+  {"id": 16, "name": "Verdandi", "name_ocidental": "Valzante", "game": "Persona 1", "arcana": "Priestess", "level": 61, "user": "Persona ultimate de Maki Sonomura"},
+  {"id": 17, "name": "Lakshmi", "name_ocidental": "Rac Sha", "game": "Persona 1", "arcana": "Priestess", "level": 70, "user": "Não informado"},
+  {"id": 18, "name": "Skuld", "name_ocidental": "Scrag", "game": "Persona 1", "arcana": "Priestess", "level": 88, "user": "Não informado"},
+
+  {"id": 19, "name": "Vesta", "name_ocidental": "Vesta", "game": "Persona 1", "arcana": "Empress", "level": 6, "user": "Persona inicial de Yukino Mayuzumi"},
+  {"id": 20, "name": "Mokosh", "name_ocidental": "Rain", "game": "Persona 1", "arcana": "Empress", "level": 15, "user": "Não informado"},
+  {"id": 21, "name": "Arianrhod", "name_ocidental": "Iron Bride", "game": "Persona 1", "arcana": "Empress", "level": 27, "user": "Não informado"},
+  {"id": 22, "name": "Brigid", "name_ocidental": "Brigit", "game": "Persona 1", "arcana": "Empress", "level": 36, "user": "Não informado"},
+  {"id": 23, "name": "Seioubo", "name_ocidental": "Celes", "game": "Persona 1", "arcana": "Empress", "level": 44, "user": "Não informado"},
+  {"id": 24, "name": "Durga", "name_ocidental": "Dorga", "game": "Persona 1", "arcana": "Empress", "level": 57, "user": "Persona ultimate de Yukino Mayuzumi"},
+  {"id": 25, "name": "Ishtar", "name_ocidental": "Ishtal", "game": "Persona 1", "arcana": "Empress", "level": 65, "user": "Não informado"},
+  {"id": 26, "name": "Kali", "name_ocidental": "Kari", "game": "Persona 1", "arcana": "Empress", "level": 85, "user": "Não informado"},
+
+  {"id": 27, "name": "Seimen Kongou", "name_ocidental": "Starion", "game": "Persona 1", "arcana": "Emperor", "level": 5, "user": "Persona inicial do protagonista"},
+  {"id": 28, "name": "Airgetlam", "name_ocidental": "Pawn", "game": "Persona 1", "arcana": "Emperor", "level": 12, "user": "Não informado"},
+  {"id": 29, "name": "Brahma", "name_ocidental": "Brax", "game": "Persona 1", "arcana": "Emperor", "level": 23, "user": "Não informado"},
+  {"id": 30, "name": "Marduk", "name_ocidental": "Ug", "game": "Persona 1", "arcana": "Emperor", "level": 34, "user": "Não informado"},
+  {"id": 31, "name": "Odin", "name_ocidental": "Odin", "game": "Persona 1", "arcana": "Emperor", "level": 43, "user": "Não informado"},
+  {"id": 32, "name": "Baal", "name_ocidental": "Bard", "game": "Persona 1", "arcana": "Emperor", "level": 55, "user": "Não informado"},
+  {"id": 33, "name": "Amen-Ra", "name_ocidental": "Ra", "game": "Persona 1", "arcana": "Emperor", "level": 62, "user": "Persona ultimate do protagonista"},
+  {"id": 34, "name": "Vishnu", "name_ocidental": "Ashura", "game": "Persona 1", "arcana": "Emperor", "level": 86, "user": "Não informado"},
+
+  {"id": 35, "name": "Yama", "name_ocidental": "Trickster", "game": "Persona 1", "arcana": "Hierophant", "level": 4, "user": "Não informado"},
+  {"id": 36, "name": "Aizen Myouou", "name_ocidental": "Voodoo", "game": "Persona 1", "arcana": "Hierophant", "level": 6, "user": "Persona inicial de Kei Nanjo"},
+  {"id": 37, "name": "Shouki", "name_ocidental": "Shogi", "game": "Persona 1", "arcana": "Hierophant", "level": 17, "user": "Não informado"},
+  {"id": 38, "name": "Ogma", "name_ocidental": "Omah", "game": "Persona 1", "arcana": "Hierophant", "level": 25, "user": "Não informado"},
+  {"id": 39, "name": "Take-Mikazuchi", "name_ocidental": "Mephisto", "game": "Persona 1", "arcana": "Hierophant", "level": 39, "user": "Não informado"},
+  {"id": 40, "name": "Thor", "name_ocidental": "Thor", "game": "Persona 1", "arcana": "Hierophant", "level": 52, "user": "Não informado"},
+  {"id": 41, "name": "Fuhedi Mergane", "name_ocidental": "Bucho", "game": "Persona 1", "arcana": "Hierophant", "level": 74, "user": "Não informado"},
+  {"id": 42, "name": "Indra", "name_ocidental": "Endora", "game": "Persona 1", "arcana": "Hierophant", "level": 89, "user": "Não informado"},
+
+  {"id": 43, "name": "Nike", "name_ocidental": "Nike", "game": "Persona 1", "arcana": "Judgement", "level": 7, "user": "Persona inicial de Eriko Kirishima"},
+  {"id": 44, "name": "Phaleg", "name_ocidental": "Halo", "game": "Persona 1", "arcana": "Judgement", "level": 18, "user": "Não informado"},
+  {"id": 45, "name": "Azrael", "name_ocidental": "Azreal", "game": "Persona 1", "arcana": "Judgement", "level": 36, "user": "Não informado"},
+  {"id": 46, "name": "Armaiti", "name_ocidental": "Allmighty", "game": "Persona 1", "arcana": "Judgement", "level": 55, "user": "Não informado"},
+  {"id": 47, "name": "Yamaoka", "name_ocidental": "Alfred", "game": "Persona 1", "arcana": "Judgement", "level": 60, "user": "Persona ultimate de Kei Nanjo"},
+  {"id": 48, "name": "Michael", "name_ocidental": "St. Michael", "game": "Persona 1", "arcana": "Judgement", "level": 62, "user": "Persona ultimate de Eriko Kirishima"},
+  {"id": 49, "name": "Satan", "name_ocidental": "Dark Angel", "game": "Persona 1", "arcana": "Judgement", "level": 79, "user": "Não informado"},
+  {"id": 50, "name": "Vohu Manah", "name_ocidental": "Abracab", "game": "Persona 1", "arcana": "Judgement", "level": 94, "user": "Não informado"},
+
+  {"id": 51, "name": "Hel", "name_ocidental": "Hera", "game": "Persona 1", "arcana": "Death", "level": 34, "user": "Não informado"},
+  {"id": 52, "name": "Ankou", "name_ocidental": "Inferno", "game": "Persona 1", "arcana": "Death", "level": 44, "user": "Não informado"},
+  {"id": 53, "name": "Mot", "name_ocidental": "Mondo", "game": "Persona 1", "arcana": "Death", "level": 58, "user": "Persona ultimate de Reiji Kido"},
+
+  {"id": 54, "name": "Bres", "name_ocidental": "Guni", "game": "Persona 1", "arcana": "Devil", "level": 10, "user": "Persona inicial de Reiji Kido"},
+  {"id": 55, "name": "Loki", "name_ocidental": "Loki", "game": "Persona 1", "arcana": "Devil", "level": 51, "user": "Não informado"},
+  {"id": 56, "name": "Beelzebub", "name_ocidental": "Beezlebum", "game": "Persona 1", "arcana": "Devil", "level": 77, "user": "Não informado"},
+  {"id": 57, "name": "Lucifer", "name_ocidental": "Lucifer", "game": "Persona 1", "arcana": "Devil", "level": 99, "user": "Não informado"},
+
+  {"id": 58, "name": "Nyarlathotep", "name_ocidental": "Massacre", "game": "Persona 1", "arcana": "Tower", "level": 66, "user": "Não informado"},
+  {"id": 59, "name": "Amatsu Mikaboshi", "name_ocidental": "Shaa", "game": "Persona 1", "arcana": "Tower", "level": 88, "user": "Não informado"},
+
+  {"id": 60, "name": "Quetzalcoatl", "name_ocidental": "Hive", "game": "Persona 1", "arcana": "World", "level": 17, "user": "Não informado"},
+  {"id": 61, "name": "Illuyanka", "name_ocidental": "Leviathan", "game": "Persona 1", "arcana": "World", "level": 29, "user": "Não informado"},
+  {"id": 62, "name": "Seiryuu", "name_ocidental": "St. Dragon", "game": "Persona 1", "arcana": "World", "level": 49, "user": "Não informado"},
+  {"id": 63, "name": "Mucalinda", "name_ocidental": "Borax", "game": "Persona 1", "arcana": "World", "level": 76, "user": "Não informado"},
+  {"id": 64, "name": "Shokuin", "name_ocidental": "Zuma", "game": "Persona 1", "arcana": "World", "level": 97, "user": "Não informado"},
+
+  {"id": 65, "name": "Eros", "name_ocidental": "Eros", "game": "Persona 1", "arcana": "Lovers", "level": 1, "user": "Persona inicial de Lisa Silverman"},
+  {"id": 66, "name": "Pixie", "name_ocidental": "Pixie", "game": "Persona 1", "arcana": "Lovers", "level": 2, "user": "Não informado"},
+
+  {"id": 67, "name": "Ogun", "name_ocidental": "Shaman", "game": "Persona 1", "arcana": "Chariot", "level": 6, "user": "Persona inicial de Masao Inaba"},
+
+  {"id": 68, "name": "Lilim", "name_ocidental": "Remy", "game": "Persona 1", "arcana": "Moon", "level": 21, "user": "Não informado"},
+
+  {"id": 69, "name": "Otohime", "name_ocidental": "Viper", "game": "Persona 1", "arcana": "Strength", "level": 50, "user": "Não informado"}
+]

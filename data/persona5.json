@@ -1,0 +1,2602 @@
+[
+  {
+    "id": 0,
+    "name": "Arsène",
+    "game": "Persona 5",
+    "arcana": "Fool",
+    "level": 1,
+    "user": "Persona inicial de Ren Amamiya (Joker)",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "---w----ws",
+      "stats": {
+        "St": 2,
+        "Ma": 2,
+        "En": 2,
+        "Ag": 3,
+        "Lu": 1
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 30,
+        "Lu": 10
+      },
+      "skills": {
+        "Eiha": 0.1,
+        "Cleave": 2,
+        "Sukunda": 4,
+        "Dream Needle": 5,
+        "Adverse Resolve": 7
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Zorro",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": null,
+    "user": "Persona inicial de Morgana"
+  },
+  {
+    "id": 0,
+    "name": "Mercurius",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": null,
+    "user": "Persona ultimate de Morgana"
+  },
+  {
+    "id": 0,
+    "name": "Diego",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": null,
+    "user": "Persona de terceiro nível de Morgana (Royal)"
+  },
+  {
+    "id": 0,
+    "name": "Jack-o'-Lantern",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 2,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "fire",
+      "resists": "--dw-w----",
+      "stats": {
+        "St": 2,
+        "Ma": 3,
+        "En": 3,
+        "Ag": 3,
+        "Lu": 2
+      },
+      "steps": {
+        "St": 15,
+        "Ma": 23,
+        "En": 23,
+        "Ag": 23,
+        "Lu": 15
+      },
+      "skills": {
+        "Agi": 0.1,
+        "Rakunda": 0.2,
+        "Sharp Student": 4,
+        "Dazzler": 5,
+        "Resist Sleep": 7
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Cait Sith",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 5,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "----sw----",
+      "stats": {
+        "St": 6,
+        "Ma": 4,
+        "En": 4,
+        "Ag": 5,
+        "Lu": 3
+      },
+      "steps": {
+        "St": 27,
+        "Ma": 18,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 14
+      },
+      "skills": {
+        "Agi": 0.1,
+        "Cleave": 0.2,
+        "Tarukaja": 0.3,
+        "Resist Sleep": 6,
+        "Sukukaja": 7,
+        "Media": 9
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Jack Frost",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 11,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ice",
+      "resists": "--wn------",
+      "stats": {
+        "St": 8,
+        "Ma": 9,
+        "En": 7,
+        "Ag": 9,
+        "Lu": 7
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 25,
+        "En": 15,
+        "Ag": 24,
+        "Lu": 13
+      },
+      "skills": {
+        "Bufu": 0.1,
+        "Ice Break": 0.2,
+        "Baisudi": 0.3,
+        "Mabufu": 12,
+        "Rakunda": 13,
+        "Freeze Boost": 15
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Nekomata",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 17,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "----w-s---",
+      "stats": {
+        "St": 13,
+        "Ma": 10,
+        "En": 12,
+        "Ag": 15,
+        "Lu": 8
+      },
+      "steps": {
+        "St": 22,
+        "Ma": 17,
+        "En": 20,
+        "Ag": 25,
+        "Lu": 16
+      },
+      "skills": {
+        "Magaru": 0.1,
+        "Terror Claw": 0.2,
+        "Evil Touch": 0.3,
+        "Hysterical Slap": 18,
+        "Wind Break": 20,
+        "Elec Wall": 21,
+        "Dodge Elec": 22
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Sandman",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 23,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "--w-ws----",
+      "stats": {
+        "St": 11,
+        "Ma": 13,
+        "En": 14,
+        "Ag": 17,
+        "Lu": 21
+      },
+      "steps": {
+        "St": 15,
+        "Ma": 17,
+        "En": 18,
+        "Ag": 22,
+        "Lu": 28
+      },
+      "skills": {
+        "Dormina": 0.1,
+        "Garula": 0.2,
+        "Dormin Rush": 0.3,
+        "Sukunda": 24,
+        "Null Sleep": 26,
+        "Magarula": 27,
+        "Sleep Boost": 28
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Choronzon",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 28,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "s-d-----w-",
+      "stats": {
+        "St": 16,
+        "Ma": 19,
+        "En": 19,
+        "Ag": 18,
+        "Lu": 19
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 20
+      },
+      "skills": {
+        "Pulinpa": 0.1,
+        "Life Drain": 0.2,
+        "Rampage": 0.3,
+        "Maeiha": 29,
+        "Dodge Elec": 30,
+        "Eiga": 31,
+        "Curse Boost": 32,
+        "Climate Decorum": 33
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Queen Mab",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 43,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "--n-sw----",
+      "stats": {
+        "St": 23,
+        "Ma": 35,
+        "En": 26,
+        "Ag": 30,
+        "Lu": 22
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 24,
+        "En": 18,
+        "Ag": 23,
+        "Lu": 16
+      },
+      "skills": {
+        "Mazionga": 0.1,
+        "Makajamaon": 0.2,
+        "Burn Boost": 0.3,
+        "Matarunda": 44,
+        "Makara Break": 46,
+        "Agidyne": 47,
+        "Concentrate": 48
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Rangda",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 48,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "rrn-w---wn",
+      "stats": {
+        "St": 28,
+        "Ma": 34,
+        "En": 30,
+        "Ag": 33,
+        "Lu": 26
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 17,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 19
+      },
+      "skills": {
+        "Swift Strike": 0.1,
+        "Bloodbath": 0.2,
+        "Counterstrike": 0.3,
+        "Eigaon": 49,
+        "Matarunda": 51,
+        "Mudoon": 53
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Forneus",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 63,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "psy",
+      "resists": "---dw-n---",
+      "stats": {
+        "St": 41,
+        "Ma": 39,
+        "En": 40,
+        "Ag": 42,
+        "Lu": 34
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 21,
+        "En": 20,
+        "Ag": 19,
+        "Lu": 18
+      },
+      "skills": {
+        "Psiodyne": 0.1,
+        "Masukunda": 0.2,
+        "Brain Jack": 0.3,
+        "Survival Trick": 65,
+        "Stagnant Air": 66,
+        "Mapsiodyne": 67,
+        "Evade Psy": 68
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Surt",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 83,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "fire",
+      "resists": "-sdwn--s--",
+      "stats": {
+        "St": 55,
+        "Ma": 54,
+        "En": 51,
+        "Ag": 50,
+        "Lu": 46
+      },
+      "steps": {
+        "St": 22,
+        "Ma": 22,
+        "En": 19,
+        "Ag": 20,
+        "Lu": 17
+      },
+      "skills": {
+        "Blazing Hell": 0.1,
+        "Attack Master": 0.2,
+        "Brave Blade": 0.3,
+        "Fire Amp": 84,
+        "Marakunda": 85,
+        "Evade Ice": 86,
+        "Gigantomachia": 88
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Futsunushi",
+    "game": "Persona 5",
+    "arcana": "Magician",
+    "level": 86,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "s------w--",
+      "stats": {
+        "St": 60,
+        "Ma": 58,
+        "En": 55,
+        "Ag": 52,
+        "Lu": 40
+      },
+      "steps": {
+        "St": 22,
+        "Ma": 21,
+        "En": 20,
+        "Ag": 19,
+        "Lu": 18
+      },
+      "skills": {
+        "Myriad Slashes": 0.1,
+        "Matarukaja": 0.2,
+        "Apt Pupil": 0.3,
+        "Charge": 88,
+        "Brave Blade": 89,
+        "Regenerate 3": 90,
+        "Firm Stance": 91,
+        "Auto-Maraku": 92
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Goemon",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": null,
+    "user": "Persona inicial de Yusuke Kitagawa"
+  },
+  {
+    "id": 0,
+    "name": "Kamu Susano-o",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": null,
+    "user": "Persona ultimate de Yusuke Kitagawa"
+  },
+  {
+    "id": 0,
+    "name": "Gorokichi",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": null,
+    "user": "Persona de terceiro nível de Yusuke Kitagawa (Royal)"
+  },
+  {
+    "id": 0,
+    "name": "Regent",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 10,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "ss-----w--",
+      "stats": {
+        "St": 10,
+        "Ma": 10,
+        "En": 10,
+        "Ag": 10,
+        "Lu": 10
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 20
+      },
+      "skills": {
+        "Maragi": 0.1,
+        "Mabufu": 0.2,
+        "Magaru": 0.3,
+        "Mazio": 0.4,
+        "Mapsi": 0.5,
+        "Mafrei": 0.6,
+        "Makouha": 0.7,
+        "Maeiha": 0.8,
+        "Skillful Combo": 0.9,
+        "Mighty Gaze": 1.0,
+        "Skillful Technique": 1.1
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Eligor",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 16,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "fire",
+      "resists": "--s-w----s",
+      "stats": {
+        "St": 12,
+        "Ma": 10,
+        "En": 13,
+        "Ag": 10,
+        "Lu": 10
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 10,
+        "En": 21,
+        "Ag": 18,
+        "Lu": 24
+      },
+      "skills": {
+        "Maragi": 0.1,
+        "Sharp Student": 0.2,
+        "Tarukaja": 0.3,
+        "Double Fangs": 18,
+        "Sukunda": 19,
+        "Memory Blow": 20
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Setanta",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 25,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "-s----ws--",
+      "stats": {
+        "St": 19,
+        "Ma": 16,
+        "En": 18,
+        "Ag": 13,
+        "Lu": 16
+      },
+      "steps": {
+        "St": 23,
+        "Ma": 14,
+        "En": 22,
+        "Ag": 23,
+        "Lu": 15
+      },
+      "skills": {
+        "Giant Slice": 0.1,
+        "Dormin Rush": 0.2,
+        "Counter": 0.3,
+        "Charge": 27,
+        "Rebellion": 29,
+        "Rising Slash": 30
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Thoth",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "nuke",
+      "resists": "------wnns",
+      "stats": {
+        "St": 21,
+        "Ma": 28,
+        "En": 21,
+        "Ag": 24,
+        "Lu": 21
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 24,
+        "En": 19,
+        "Ag": 20,
+        "Lu": 19
+      },
+      "skills": {
+        "Taunt": 0.1,
+        "Freila": 0.2,
+        "Masukunda": 0.3,
+        "Megido": 37,
+        "Psy Wall": 39,
+        "Concentrate": 40,
+        "Growth 2": 42
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Barong",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 52,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "-s--sw--nw",
+      "stats": {
+        "St": 33,
+        "Ma": 35,
+        "En": 33,
+        "Ag": 37,
+        "Lu": 25
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 21,
+        "Ag": 22,
+        "Lu": 15
+      },
+      "skills": {
+        "Ziodyne": 0.1,
+        "Wage War": 0.2,
+        "Invigorate 2": 0.3,
+        "Elec Break": 54,
+        "Null Elec": 55,
+        "Maziodyne": 57
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "King Frost",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 61,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ice",
+      "resists": "---d----n-",
+      "stats": {
+        "St": 40,
+        "Ma": 44,
+        "En": 43,
+        "Ag": 29,
+        "Lu": 34
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 24,
+        "En": 23,
+        "Ag": 17,
+        "Lu": 16
+      },
+      "skills": {
+        "Bufudyne": 0.1,
+        "Ice Break": 0.2,
+        "Megaton Raid": 0.3,
+        "Freeze Boost": 62,
+        "Mabufudyne": 64,
+        "Concentrate": 65,
+        "Ice Amp": 67
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Oberon",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 66,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "----s-nw--",
+      "stats": {
+        "St": 40,
+        "Ma": 45,
+        "En": 42,
+        "Ag": 43,
+        "Lu": 35
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 18
+      },
+      "skills": {
+        "Ziodyne": 0.1,
+        "Nocturnal Flash": 0.2,
+        "Heat Wave": 0.3,
+        "Matarukaja": 68,
+        "Myriad Slashes": 69,
+        "Evade Nuke": 70,
+        "Samarecarm": 71,
+        "Elec Amp": 72
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Baal",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 82,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "--s--d--s-",
+      "stats": {
+        "St": 54,
+        "Ma": 58,
+        "En": 53,
+        "Ag": 47,
+        "Lu": 41
+      },
+      "steps": {
+        "St": 22,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 19,
+        "Lu": 17
+      },
+      "skills": {
+        "Panta Rhei": 0.1,
+        "Revolution": 0.2,
+        "Matarukaja": 0.3,
+        "Ayamur": 84,
+        "Tetraja": 85,
+        "Charge": 86,
+        "Vacuum Wave": 87
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Odin",
+    "game": "Persona 5",
+    "arcana": "Emperor",
+    "level": 84,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "----nd--rr",
+      "stats": {
+        "St": 53,
+        "Ma": 58,
+        "En": 54,
+        "Ag": 52,
+        "Lu": 42
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 18
+      },
+      "skills": {
+        "Thunder Reign": 0.1,
+        "Myriad Slashes": 0.2,
+        "Marakukaja": 0.3,
+        "Wild Thunder": 86,
+        "Concentrate": 87,
+        "Fast Heal": 88,
+        "Elec Amp": 89
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Berith",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 9,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "-nsw------",
+      "stats": {
+        "St": 9,
+        "Ma": 6,
+        "En": 8,
+        "Ag": 8,
+        "Lu": 3
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 20
+      },
+      "skills": {
+        "Cleave": 0.1,
+        "Rakukaja": 0.2,
+        "Tarukaja": 10,
+        "Dodge Fire": 11,
+        "Power Slash": 13
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Orobas",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 17,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "fire",
+      "resists": "---w-s---s",
+      "stats": {
+        "St": 11,
+        "Ma": 14,
+        "En": 15,
+        "Ag": 12,
+        "Lu": 6
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 15,
+        "En": 22,
+        "Ag": 19,
+        "Lu": 21
+      },
+      "skills": {
+        "Maragi": 0.1,
+        "Sukukaja": 0.2,
+        "Dekaja": 0.3,
+        "Marakunda": 19,
+        "Fire Break": 20,
+        "Makajamaon": 21
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Anzu",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 25,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "-w--sr-w--",
+      "stats": {
+        "St": 14,
+        "Ma": 18,
+        "En": 15,
+        "Ag": 21,
+        "Lu": 14
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 21,
+        "En": 18,
+        "Ag": 25,
+        "Lu": 18
+      },
+      "skills": {
+        "Garula": 0.1,
+        "Masukukaja": 0.2,
+        "Wind Break": 0.3,
+        "Assault Dive": 27,
+        "Dekaja": 28,
+        "Null Forget": 29
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Daisoujou",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 40,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "s-------nw",
+      "stats": {
+        "St": 21,
+        "Ma": 33,
+        "En": 24,
+        "Ag": 24,
+        "Lu": 25
+      },
+      "steps": {
+        "St": 16,
+        "Ma": 24,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 17
+      },
+      "skills": {
+        "Spirit Drain": 0.1,
+        "Makouga": 0.2,
+        "Samsara": 41,
+        "Bless Boost": 42,
+        "Diarahan": 43,
+        "Me Patra": 44,
+        "Null Rage": 45
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Mishaguji",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 52,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "s--wn----d",
+      "stats": {
+        "St": 32,
+        "Ma": 32,
+        "En": 32,
+        "Ag": 32,
+        "Lu": 35
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 20
+      },
+      "skills": {
+        "Regenerate 3": 0.1,
+        "Brain Jack": 0.2,
+        "Psiodyne": 0.3,
+        "One-shot Kill": 54,
+        "Endure": 55,
+        "Deathbound": 56,
+        "Ailment Boost": 57
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Bishamonten",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 67,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "nuke",
+      "resists": "--dw----ss",
+      "stats": {
+        "St": 51,
+        "Ma": 37,
+        "En": 42,
+        "Ag": 44,
+        "Lu": 34
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 18,
+        "En": 20,
+        "Ag": 21,
+        "Lu": 17
+      },
+      "skills": {
+        "Freidyne": 0.1,
+        "Diarahan": 0.2,
+        "Deadly Fury": 0.3,
+        "Mafreidyne": 69,
+        "Nuke Amp": 71,
+        "Tetrakarn": 72,
+        "God's Hand": 73
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kohryu",
+    "game": "Persona 5",
+    "arcana": "Hierophant",
+    "level": 76,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "psy",
+      "resists": "----r-nwn-",
+      "stats": {
+        "St": 43,
+        "Ma": 51,
+        "En": 50,
+        "Ag": 53,
+        "Lu": 38
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 21,
+        "En": 21,
+        "Ag": 22,
+        "Lu": 16
+      },
+      "skills": {
+        "Psycho Force": 0.1,
+        "Mediarahan": 0.2,
+        "Mapsiodyne": 0.3,
+        "Life Aid": 78,
+        "Concentrate": 79,
+        "Psy Amp": 80,
+        "Spell Master": 82
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Carmen",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": null,
+    "user": "Persona inicial de Ann Takamaki"
+  },
+  {
+    "id": 0,
+    "name": "Hecate",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": null,
+    "user": "Persona ultimate de Ann Takamaki"
+  },
+  {
+    "id": 0,
+    "name": "Célestine",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": null,
+    "user": "Persona de terceiro nível de Ann Takamaki (Royal)"
+  },
+  {
+    "id": 0,
+    "name": "Pixie",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 2,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "-w-ws---sw",
+      "stats": {
+        "St": 1,
+        "Ma": 3,
+        "En": 3,
+        "Ag": 4,
+        "Lu": 2
+      },
+      "steps": {
+        "St": 10,
+        "Ma": 28,
+        "En": 17,
+        "Ag": 28,
+        "Lu": 14
+      },
+      "skills": {
+        "Zio": 0.1,
+        "Dia": 0.2,
+        "Patra": 3,
+        "Tarukaja": 4,
+        "Resist Confuse": 5
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Saki Mitama",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 6,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "healing",
+      "resists": "---s-w----",
+      "stats": {
+        "St": 4,
+        "Ma": 6,
+        "En": 5,
+        "Ag": 6,
+        "Lu": 4
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 21,
+        "En": 21,
+        "Ag": 25,
+        "Lu": 14
+      },
+      "skills": {
+        "Bufu": 0.1,
+        "Energy Drop": 0.2,
+        "Wind Wall": 0.3,
+        "Growth 1": 7,
+        "Rakukaja": 8,
+        "Resist Dizzy": 10
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Ame-no-Uzume",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 13,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "--d---w---",
+      "stats": {
+        "St": 7,
+        "Ma": 10,
+        "En": 9,
+        "Ag": 11,
+        "Lu": 9
+      },
+      "steps": {
+        "St": 16,
+        "Ma": 21,
+        "En": 20,
+        "Ag": 23,
+        "Lu": 20
+      },
+      "skills": {
+        "Mazio": 0.1,
+        "Magaru": 0.2,
+        "Media": 0.3,
+        "Nocturnal Flash": 15,
+        "Baisudi": 16,
+        "Divine Grace": 18
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Leanan Sidhe",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 19,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "--w--ss---",
+      "stats": {
+        "St": 9,
+        "Ma": 17,
+        "En": 12,
+        "Ag": 16,
+        "Lu": 10
+      },
+      "steps": {
+        "St": 15,
+        "Ma": 26,
+        "En": 18,
+        "Ag": 25,
+        "Lu": 16
+      },
+      "skills": {
+        "Rakunda": 0.1,
+        "Psio": 0.2,
+        "Marin Karin": 20,
+        "Mamudo": 21,
+        "Mapsi": 22,
+        "Eiga": 23
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kushinada",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 42,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "healing",
+      "resists": "---w---wr-",
+      "stats": {
+        "St": 24,
+        "Ma": 30,
+        "En": 26,
+        "Ag": 28,
+        "Lu": 25
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 22,
+        "Lu": 18
+      },
+      "skills": {
+        "Hysterical Slap": 0.1,
+        "Psy Wall": 0.2,
+        "Mediarama": 0.3,
+        "Matarukaja": 44,
+        "Null Confuse": 45,
+        "Wind Wall": 46,
+        "Amrita Shower": 47,
+        "Null Ice": 48
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Narcissus",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 48,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "--w-ns--s-",
+      "stats": {
+        "St": 27,
+        "Ma": 31,
+        "En": 29,
+        "Ag": 33,
+        "Lu": 31
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 20,
+        "En": 19,
+        "Ag": 21,
+        "Lu": 23
+      },
+      "skills": {
+        "Dazzler": 0.1,
+        "Magarula": 0.2,
+        "Energy Drop": 0.3,
+        "Growth 3": 50,
+        "Dizzy Boost": 51,
+        "Mediarama": 52,
+        "Ambient Aid": 53
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Parvati",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 56,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "psy",
+      "resists": "---r--s-sw",
+      "stats": {
+        "St": 33,
+        "Ma": 39,
+        "En": 33,
+        "Ag": 39,
+        "Lu": 31
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 23,
+        "En": 21,
+        "Ag": 21,
+        "Lu": 15
+      },
+      "skills": {
+        "Diarama": 0.1,
+        "Psiodyne": 0.2,
+        "Psy Break": 0.3,
+        "Energy Shower": 57,
+        "Diarahan": 58,
+        "Mapsiodyne": 59,
+        "Null Ice": 61
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Raphael",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 78,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "---d--n-n-",
+      "stats": {
+        "St": 57,
+        "Ma": 45,
+        "En": 49,
+        "Ag": 55,
+        "Lu": 35
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 18,
+        "En": 20,
+        "Ag": 22,
+        "Lu": 16
+      },
+      "skills": {
+        "Sword Dance": 0.1,
+        "Charge": 0.2,
+        "Dekaja": 0.3,
+        "Heat Riser": 80,
+        "Growth 3": 81,
+        "Adverse Resolve": 82,
+        "Arms Master": 83
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Ishtar",
+    "game": "Persona 5",
+    "arcana": "Lovers",
+    "level": 85,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "healing",
+      "resists": "----nw----",
+      "stats": {
+        "St": 48,
+        "Ma": 59,
+        "En": 49,
+        "Ag": 58,
+        "Lu": 48
+      },
+      "steps": {
+        "St": 19,
+        "Ma": 22,
+        "En": 18,
+        "Ag": 22,
+        "Lu": 19
+      },
+      "skills": {
+        "Mediarahan": 0.1,
+        "Samarecarm": 0.2,
+        "Drain Wind": 0.3,
+        "Insta-Heal": 87,
+        "Maziodyne": 88,
+        "Spell Master": 89,
+        "Salvation": 90
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Robin Hood",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": null,
+    "user": "Persona inicial de Goro Akechi"
+  },
+  {
+    "id": 0,
+    "name": "Loki",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": null,
+    "user": "Persona verdadeira de Goro Akechi"
+  },
+  {
+    "id": 0,
+    "name": "Hereward",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": null,
+    "user": "Persona de terceiro nível de Goro Akechi (Royal)"
+  },
+  {
+    "id": 0,
+    "name": "Angel",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 9,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "-w--s---nw",
+      "stats": {
+        "St": 6,
+        "Ma": 9,
+        "En": 5,
+        "Ag": 9,
+        "Lu": 5
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 26,
+        "En": 16,
+        "Ag": 26,
+        "Lu": 15
+      },
+      "skills": {
+        "Kouha": 0.1,
+        "Makajam": 0.2,
+        "Dia": 0.3,
+        "Baisudi": 10,
+        "Dodge Curse": 11,
+        "Dekunda": 12
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Archangel",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 14,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "----w---nw",
+      "stats": {
+        "St": 11,
+        "Ma": 9,
+        "En": 10,
+        "Ag": 12,
+        "Lu": 7
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 17,
+        "En": 21,
+        "Ag": 22,
+        "Lu": 16
+      },
+      "skills": {
+        "Giant Slice": 0.1,
+        "Dazzler": 0.2,
+        "Hama": 0.3,
+        "Rebellion": 16,
+        "Power Slash": 17,
+        "Vajra Blast": 19
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Principality",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "--s-----nw",
+      "stats": {
+        "St": 17,
+        "Ma": 19,
+        "En": 18,
+        "Ag": 21,
+        "Lu": 19
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 21,
+        "En": 18,
+        "Ag": 21,
+        "Lu": 20
+      },
+      "skills": {
+        "Makouga": 0.1,
+        "Makajamaon": 0.2,
+        "Tetraja": 0.3,
+        "Mediarama": 30,
+        "Forget Boost": 32,
+        "Bless Boost": 34,
+        "Mabaisudi": 35
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Power",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 41,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "-----s--nw",
+      "stats": {
+        "St": 30,
+        "Ma": 26,
+        "En": 28,
+        "Ag": 25,
+        "Lu": 21
+      },
+      "steps": {
+        "St": 23,
+        "Ma": 20,
+        "En": 21,
+        "Ag": 19,
+        "Lu": 17
+      },
+      "skills": {
+        "Hamaon": 0.1,
+        "Brain Shake": 0.2,
+        "Swift Strike": 42,
+        "Makouga": 43,
+        "Bless Boost": 44,
+        "Masukukaja": 45,
+        "Null Curse": 46
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Melchizedek",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 58,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "-----ws-dn",
+      "stats": {
+        "St": 37,
+        "Ma": 32,
+        "En": 40,
+        "Ag": 39,
+        "Lu": 33
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 18,
+        "En": 22,
+        "Ag": 20,
+        "Lu": 16
+      },
+      "skills": {
+        "Megaton Raid": 0.1,
+        "Hamaon": 0.2,
+        "Hama Boost": 59,
+        "Revolution": 60,
+        "Mahamaon": 62,
+        "Matarukaja": 63,
+        "God's Hand": 65
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Dominion",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 68,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "----w--rns",
+      "stats": {
+        "St": 42,
+        "Ma": 45,
+        "En": 43,
+        "Ag": 44,
+        "Lu": 37
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 18
+      },
+      "skills": {
+        "Makajamaon": 0.1,
+        "Hamaon": 0.2,
+        "Kougaon": 0.3,
+        "Makougaon": 70,
+        "Hama Boost": 71,
+        "Mahamaon": 72,
+        "Evade Curse": 74
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Throne",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 72,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "--n--n-wr-",
+      "stats": {
+        "St": 42,
+        "Ma": 49,
+        "En": 43,
+        "Ag": 46,
+        "Lu": 43
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 21,
+        "Lu": 19
+      },
+      "skills": {
+        "Agidyne": 0.1,
+        "Hamaon": 0.2,
+        "Burn Boost": 0.3,
+        "Fire Amp": 74,
+        "Makougaon": 75,
+        "Invigorate 3": 76,
+        "Inferno": 78
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Uriel",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 81,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "--n----dr-",
+      "stats": {
+        "St": 50,
+        "Ma": 54,
+        "En": 49,
+        "Ag": 55,
+        "Lu": 42
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 21,
+        "En": 20,
+        "Ag": 22,
+        "Lu": 16
+      },
+      "skills": {
+        "Deathbound": 0.1,
+        "Myriad Slashes": 0.2,
+        "Bloodbath": 0.3,
+        "Repel Nuke": 83,
+        "Megidolaon": 84,
+        "Angelic Grace": 85,
+        "Spell Master": 86
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Metatron",
+    "game": "Persona 5",
+    "arcana": "Justice",
+    "level": 89,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "----wrdd-w",
+      "stats": {
+        "St": 54,
+        "Ma": 61,
+        "En": 60,
+        "Ag": 57,
+        "Lu": 42
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 21,
+        "Ag": 20,
+        "Lu": 17
+      },
+      "skills": {
+        "Mahamaon": 0.1,
+        "Sword Dance": 0.2,
+        "Makougaon": 0.3,
+        "Megidolaon": 91,
+        "Hama Boost": 92,
+        "Concentrate": 93,
+        "Bless Amp": 94,
+        "Divine Judgement": 95
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kelpie",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 6,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "---sw-----",
+      "stats": {
+        "St": 5,
+        "Ma": 5,
+        "En": 5,
+        "Ag": 6,
+        "Lu": 4
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 24,
+        "Lu": 16
+      },
+      "skills": {
+        "Garu": 0.1,
+        "Lunge": 0.2,
+        "Resist Brainwash": 8,
+        "Sukukaja": 9,
+        "Terror Claw": 10
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Shiisaa",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 15,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "s-----w-nw",
+      "stats": {
+        "St": 10,
+        "Ma": 11,
+        "En": 11,
+        "Ag": 11,
+        "Lu": 9
+      },
+      "steps": {
+        "St": 19,
+        "Ma": 21,
+        "En": 21,
+        "Ag": 21,
+        "Lu": 18
+      },
+      "skills": {
+        "Double Fangs": 0.1,
+        "Skull Cracker": 0.2,
+        "Frei": 0.3,
+        "Dodge Curse": 16,
+        "Rampage": 17,
+        "Dodge Elec": 19
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Oni",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 20,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "ss--------",
+      "stats": {
+        "St": 19,
+        "Ma": 9,
+        "En": 17,
+        "Ag": 12,
+        "Lu": 10
+      },
+      "steps": {
+        "St": 25,
+        "Ma": 17,
+        "En": 23,
+        "Ag": 19,
+        "Lu": 14
+      },
+      "skills": {
+        "Rampage": 0.1,
+        "Counter": 0.2,
+        "Snap": 0.3,
+        "Giant Slice": 22,
+        "Sharp Student": 23,
+        "Memory Blow": 24
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Rakshasa",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 24,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "sns--w--ws",
+      "stats": {
+        "St": 20,
+        "Ma": 15,
+        "En": 18,
+        "Ag": 17,
+        "Lu": 9
+      },
+      "steps": {
+        "St": 24,
+        "Ma": 17,
+        "En": 22,
+        "Ag": 23,
+        "Lu": 11
+      },
+      "skills": {
+        "Giant Slice": 0.1,
+        "Wind Wall": 0.2,
+        "Tarukaja": 0.3,
+        "Regenerate 1": 26,
+        "Mind Slice": 27,
+        "Counterstrike": 28,
+        "Adverse Resolve": 30
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Orlov",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 30,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "ss-------w",
+      "stats": {
+        "St": 30,
+        "Ma": 30,
+        "En": 30,
+        "Ag": 30,
+        "Lu": 30
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 20
+      },
+      "skills": {
+        "Maragion": 0.1,
+        "Mabufula": 0.2,
+        "Magarula": 0.3,
+        "Mazionga": 0.4,
+        "Mapsio": 0.5,
+        "Mafreila": 0.6,
+        "Makouga": 0.7,
+        "Maeiga": 0.8,
+        "Heated Bloodline": 0.9,
+        "Electric Bloodline": 1.0,
+        "Atomic Bloodline": 1.1
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Zouchouten",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 31,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "elec",
+      "resists": "s----w----",
+      "stats": {
+        "St": 22,
+        "Ma": 19,
+        "En": 24,
+        "Ag": 18,
+        "Lu": 17
+      },
+      "steps": {
+        "St": 25,
+        "Ma": 15,
+        "En": 22,
+        "Ag": 25,
+        "Lu": 12
+      },
+      "skills": {
+        "Kill Rush": 0.1,
+        "Zionga": 0.2,
+        "Terror Claw": 32,
+        "Sharp Student": 33,
+        "Resist Fear": 34,
+        "Swift Strike": 35,
+        "Attack Master": 36
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Valkyrie",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 44,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "-swr----n-",
+      "stats": {
+        "St": 33,
+        "Ma": 24,
+        "En": 28,
+        "Ag": 29,
+        "Lu": 25
+      },
+      "steps": {
+        "St": 25,
+        "Ma": 14,
+        "En": 21,
+        "Ag": 25,
+        "Lu": 12
+      },
+      "skills": {
+        "Rising Slash": 0.1,
+        "Counterstrike": 0.2,
+        "Attack Master": 45,
+        "Deathbound": 46,
+        "Matarukaja": 47,
+        "Dodge Phys": 49
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hanuman",
+    "game": "Persona 5",
+    "arcana": "Strength",
+    "level": 64,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "phys",
+      "resists": "-s-w--s-s-",
+      "stats": {
+        "St": 43,
+        "Ma": 38,
+        "En": 40,
+        "Ag": 40,
+        "Lu": 38
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 19,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 16
+      },
+      "skills": {
+        "Tempest Slash": 0.1,
+        "Matarunda": 0.2,
+        "Revolution": 0.3,
+        "Deathbound": 65,
+        "Tetra Break": 67,
+        "Regenerate 3": 69
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kodama",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 11,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "--ws------",
+      "stats": {
+        "St": 7,
+        "Ma": 11,
+        "En": 8,
+        "Ag": 10,
+        "Lu": 4
+      },
+      "steps": {
+        "St": 15,
+        "Ma": 24,
+        "En": 17,
+        "Ag": 25,
+        "Lu": 17
+      },
+      "skills": {
+        "Garu": 0.1,
+        "Rakunda": 0.2,
+        "Psi": 12,
+        "Evil Touch": 13,
+        "Fear Boost": 14,
+        "Tarukaja": 15,
+        "Resist Fear": 17
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Fuu-Ki",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 23,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "-s--wd----",
+      "stats": {
+        "St": 14,
+        "Ma": 17,
+        "En": 16,
+        "Ag": 15,
+        "Lu": 14
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 23,
+        "En": 21,
+        "Ag": 20,
+        "Lu": 18
+      },
+      "skills": {
+        "Tetra Break": 0.1,
+        "Tarukaja": 0.2,
+        "Garula": 0.3,
+        "Wind Boost": 25,
+        "Magarula": 26,
+        "Resist Wind": 27
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Neko Shogun",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 30,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "s---sw--ns",
+      "stats": {
+        "St": 19,
+        "Ma": 20,
+        "En": 19,
+        "Ag": 21,
+        "Lu": 18
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 21,
+        "En": 18,
+        "Ag": 25,
+        "Lu": 15
+      },
+      "skills": {
+        "Psio": 0.1,
+        "Diarama": 0.2,
+        "Masukukaja": 0.3,
+        "Invigorate 1": 31,
+        "Cornered Fang": 33,
+        "Defense Master": 35,
+        "Fortified Moxy": 36
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kaiwan",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "-n----nw--",
+      "stats": {
+        "St": 23,
+        "Ma": 26,
+        "En": 24,
+        "Ag": 22,
+        "Lu": 20
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 19,
+        "Lu": 19
+      },
+      "skills": {
+        "Makajam": 0.1,
+        "Psio": 0.2,
+        "Forget Boost": 37,
+        "Speed Master": 38,
+        "Makajamaon": 39,
+        "Psiodyne": 40,
+        "Marakunda": 41
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Garuda",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 52,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "-----s--r-",
+      "stats": {
+        "St": 30,
+        "Ma": 36,
+        "En": 29,
+        "Ag": 39,
+        "Lu": 29
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 21,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 18
+      },
+      "skills": {
+        "Garudyne": 0.1,
+        "Mind Slice": 0.2,
+        "Amrita Shower": 53,
+        "Masukukaja": 54,
+        "Evade Elec": 55,
+        "Magarudyne": 57,
+        "Wind Amp": 59
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Vasuki",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 68,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "---nn----w",
+      "stats": {
+        "St": 42,
+        "Ma": 45,
+        "En": 44,
+        "Ag": 42,
+        "Lu": 38
+      },
+      "steps": {
+        "St": 20,
+        "Ma": 22,
+        "En": 21,
+        "Ag": 19,
+        "Lu": 18
+      },
+      "skills": {
+        "Mahamaon": 0.1,
+        "Brain Jack": 0.2,
+        "Triple Down": 0.3,
+        "Trigger Happy": 70,
+        "Makarakarn": 71,
+        "Brainwash Boost": 72,
+        "Null Curse": 73
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Sraosha",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 80,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "bless",
+      "resists": "----d---rw",
+      "stats": {
+        "St": 47,
+        "Ma": 56,
+        "En": 45,
+        "Ag": 56,
+        "Lu": 43
+      },
+      "steps": {
+        "St": 19,
+        "Ma": 23,
+        "En": 18,
+        "Ag": 23,
+        "Lu": 17
+      },
+      "skills": {
+        "Kougaon": 0.1,
+        "Mahamaon": 0.2,
+        "Hama Boost": 0.3,
+        "Makougaon": 81,
+        "Angelic Grace": 83,
+        "Amrita Shower": 84,
+        "Debilitate": 85
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hastur",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 84,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "wind",
+      "resists": "--s--dn--n",
+      "stats": {
+        "St": 51,
+        "Ma": 59,
+        "En": 52,
+        "Ag": 56,
+        "Lu": 41
+      },
+      "steps": {
+        "St": 19,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 21,
+        "Lu": 18
+      },
+      "skills": {
+        "Vacuum Wave": 0.1,
+        "Nocturnal Flash": 0.2,
+        "Debilitate": 0.3,
+        "Abyssal Eye": 86,
+        "Wind Amp": 87,
+        "Spirit Drain": 88,
+        "Repel Wind": 89
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Lucifer",
+    "game": "Persona 5",
+    "arcana": "Star",
+    "level": 93,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "nnssss--wd",
+      "stats": {
+        "St": 61,
+        "Ma": 59,
+        "En": 59,
+        "Ag": 56,
+        "Lu": 51
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 20,
+        "En": 20,
+        "Ag": 19,
+        "Lu": 17
+      },
+      "skills": {
+        "Gigantomachia": 0.1,
+        "Drain Curse": 0.2,
+        "Morning Star": 94,
+        "Spell Master": 95,
+        "Heat Riser": 96,
+        "Repel Bless": 97,
+        "Insta-Heal": 98,
+        "Drain Phys": 99
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Incubus",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 5,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "--w-s---w-",
+      "stats": {
+        "St": 4,
+        "Ma": 6,
+        "En": 4,
+        "Ag": 5,
+        "Lu": 3
+      },
+      "steps": {
+        "St": 16,
+        "Ma": 20,
+        "En": 18,
+        "Ag": 27,
+        "Lu": 16
+      },
+      "skills": {
+        "Life Drain": 0.1,
+        "Dream Needle": 0.2,
+        "Dormina": 7,
+        "Tarunda": 8,
+        "Dodge Curse": 9
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Flauros",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 19,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ailment",
+      "resists": "--nw-s-s--",
+      "stats": {
+        "St": 15,
+        "Ma": 11,
+        "En": 13,
+        "Ag": 14,
+        "Lu": 11
+      },
+      "steps": {
+        "St": 23,
+        "Ma": 17,
+        "En": 21,
+        "Ag": 21,
+        "Lu": 18
+      },
+      "skills": {
+        "Giant Slice": 0.1,
+        "Dormin Rush": 0.2,
+        "Dekaja": 0.3,
+        "Dodge Phys": 20,
+        "Rebellion": 22,
+        "Cornered Fang": 23,
+        "Heat Up": 24
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Andras",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 27,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ice",
+      "resists": "--ws--s-wn",
+      "stats": {
+        "St": 15,
+        "Ma": 19,
+        "En": 19,
+        "Ag": 21,
+        "Lu": 14
+      },
+      "steps": {
+        "St": 18,
+        "Ma": 22,
+        "En": 21,
+        "Ag": 23,
+        "Lu": 16
+      },
+      "skills": {
+        "Foul Breath": 0.1,
+        "Terror Claw": 0.2,
+        "Evil Touch": 28,
+        "Fear Boost": 29,
+        "Rakunda": 31,
+        "Ghastly Wail": 32
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Lilim",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 32,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ice",
+      "resists": "---s-w--wn",
+      "stats": {
+        "St": 17,
+        "Ma": 23,
+        "En": 18,
+        "Ag": 25,
+        "Lu": 20
+      },
+      "steps": {
+        "St": 14,
+        "Ma": 20,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 23
+      },
+      "skills": {
+        "Bufula": 0.1,
+        "Lullaby": 0.2,
+        "Freeze Boost": 0.3,
+        "Masukunda": 34,
+        "Dodge Bless": 35,
+        "Spirit Drain": 36,
+        "Mabufula": 37
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Pazuzu",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 45,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "-----s--wn",
+      "stats": {
+        "St": 29,
+        "Ma": 33,
+        "En": 27,
+        "Ag": 26,
+        "Lu": 27
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 21,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 19
+      },
+      "skills": {
+        "Maeiga": 0.1,
+        "Tentarafoo": 0.2,
+        "Mudoon": 0.3,
+        "Ambient Aid": 47,
+        "Evil Smile": 48,
+        "Stagnant Air": 49,
+        "Eigaon": 50
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Baphomet",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 58,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "almighty",
+      "resists": "--s-----wn",
+      "stats": {
+        "St": 34,
+        "Ma": 42,
+        "En": 36,
+        "Ag": 38,
+        "Lu": 31
+      },
+      "steps": {
+        "St": 17,
+        "Ma": 23,
+        "En": 17,
+        "Ag": 21,
+        "Lu": 18
+      },
+      "skills": {
+        "Agidyne": 0.1,
+        "Evade Fire": 0.2,
+        "Burn Boost": 0.3,
+        "Bufudyne": 59,
+        "Ziodyne": 61,
+        "Shock Boost": 62,
+        "Freeze Boost": 63
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Nebiros",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 74,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "------n-ws",
+      "stats": {
+        "St": 45,
+        "Ma": 52,
+        "En": 44,
+        "Ag": 46,
+        "Lu": 42
+      },
+      "steps": {
+        "St": 19,
+        "Ma": 24,
+        "En": 19,
+        "Ag": 20,
+        "Lu": 18
+      },
+      "skills": {
+        "Marin Karin": 0.1,
+        "Mapsiodyne": 0.2,
+        "Marakukaja": 0.3,
+        "Brain Jack": 76,
+        "Brainwash Boost": 77,
+        "Megidolaon": 78,
+        "Null Bless": 80
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Belial",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 82,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "n--s-----n",
+      "stats": {
+        "St": 52,
+        "Ma": 53,
+        "En": 51,
+        "Ag": 48,
+        "Lu": 49
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 18,
+        "Lu": 19
+      },
+      "skills": {
+        "Eigaon": 0.1,
+        "Bloodbath": 0.2,
+        "Curse Amp": 0.3,
+        "Maeigaon": 84,
+        "Fear Boost": 85,
+        "Mamudoon": 86,
+        "Demonic Decree": 88
+      }
+    }
+  },
+  {
+    "id": 0,
+    "name": "Beelzebub",
+    "game": "Persona 5",
+    "arcana": "Devil",
+    "level": 87,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "curse",
+      "resists": "--d-----wr",
+      "stats": {
+        "St": 55,
+        "Ma": 61,
+        "En": 54,
+        "Ag": 56,
+        "Lu": 42
+      },
+      "steps": {
+        "St": 21,
+        "Ma": 22,
+        "En": 20,
+        "Ag": 20,
+        "Lu": 17
+      },
+      "skills": {
+        "Maeigaon": 0.1,
+        "Mamudoon": 0.2,
+        "Evil Smile": 0.3,
+        "Curse Amp": 88,
+        "Concentrate": 89,
+        "Demonic Decree": 90,
+        "Repel Ice": 91,
+        "Megidolaon": 92
+      }
+    }
+  }
+]

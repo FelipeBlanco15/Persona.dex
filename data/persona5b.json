@@ -1,0 +1,68 @@
+[
+  {"id": 0, "name": "Silky", "game": "Persona 5", "arcana": "Priestess", "level": 6, "user": "Não informado"},
+  {"id": 0, "name": "Koh-i-Noor", "game": "Persona 5", "arcana": "Priestess", "level": 25, "user": "Não informado"},
+  {"id": 0, "name": "Isis", "game": "Persona 5", "arcana": "Priestess", "level": 26, "user": "Não informado"},
+  {"id": 0, "name": "Sarasvati", "game": "Persona 5", "arcana": "Priestess", "level": 50, "user": "Não informado"},
+  {"id": 0, "name": "Scathach", "game": "Persona 5", "arcana": "Priestess", "level": 77, "user": "Não informado"},
+  {"id": 0, "name": "Cybele", "game": "Persona 5", "arcana": "Priestess", "level": 83, "user": "Persona ultimate de Makoto Niijima"},
+
+  {"id": 0, "name": "Milady", "game": "Persona 5", "arcana": "Empress", "level": 36, "user": "Persona inicial de Noir"},
+  {"id": 0, "name": "Queen's Necklace", "game": "Persona 5", "arcana": "Empress", "level": 15, "user": "Não informado"},
+  {"id": 0, "name": "Lamia", "game": "Persona 5", "arcana": "Empress", "level": 26, "user": "Não informado"},
+  {"id": 0, "name": "Dakini", "game": "Persona 5", "arcana": "Empress", "level": 50, "user": "Não informado"},
+  {"id": 0, "name": "Hariti", "game": "Persona 5", "arcana": "Empress", "level": 40, "user": "Não informado"},
+  {"id": 0, "name": "Kali", "game": "Persona 5", "arcana": "Empress", "level": 77, "user": "Não informado"},
+  {"id": 0, "name": "Alilat", "game": "Persona 5", "arcana": "Empress", "level": 81, "user": "Não informado"},
+  {"id": 0, "name": "Mother Harlot", "game": "Persona 5", "arcana": "Empress", "level": 85, "user": "Persona ultimate de Haru Okumura"},
+
+  {"id": 0, "name": "Norn", "game": "Persona 5", "arcana": "Fortune", "level": 52, "user": "Não informado"},
+  {"id": 0, "name": "Fortuna", "game": "Persona 5", "arcana": "Fortune", "level": 46, "user": "Não informado"},
+  {"id": 0, "name": "Atropos", "game": "Persona 5", "arcana": "Fortune", "level": 39, "user": "Não informado"},
+  {"id": 0, "name": "Lachesis", "game": "Persona 5", "arcana": "Fortune", "level": 34, "user": "Não informado"},
+  {"id": 0, "name": "Clotho", "game": "Persona 5", "arcana": "Fortune", "level": 26, "user": "Não informado"},
+  {"id": 0, "name": "Lakshmi", "game": "Persona 5", "arcana": "Fortune", "level": null, "user": "Persona ultimate de Chihaya Mifune"},
+
+  {"id": 0, "name": "Attis", "game": "Persona 5", "arcana": "Hanged Man", "level": 82, "user": "Persona ultimate de Munehisa Iwai"},
+  {"id": 0, "name": "Vasuki", "game": "Persona 5", "arcana": "Hanged Man", "level": 68, "user": "Não informado"},
+  {"id": 0, "name": "Moloch", "game": "Persona 5", "arcana": "Hanged Man", "level": 60, "user": "Não informado"},
+  {"id": 0, "name": "Jatayu", "game": "Persona 5", "arcana": "Hanged Man", "level": 51, "user": "Não informado"},
+  {"id": 0, "name": "Hecatoncheires", "game": "Persona 5", "arcana": "Hanged Man", "level": 42, "user": "Não informado"},
+  {"id": 0, "name": "Emperor's Amulet", "game": "Persona 5", "arcana": "Hanged Man", "level": 35, "user": "Não informado"},
+  {"id": 0, "name": "Take-Minakata", "game": "Persona 5", "arcana": "Hanged Man", "level": 29, "user": "Não informado"},
+  {"id": 0, "name": "Orthrus", "game": "Persona 5", "arcana": "Hanged Man", "level": 21, "user": "Não informado"},
+  {"id": 0, "name": "Inugami", "game": "Persona 5", "arcana": "Hanged Man", "level": 14, "user": "Não informado"},
+  {"id": 0, "name": "Hua Po", "game": "Persona 5", "arcana": "Hanged Man", "level": 9, "user": "Não informado"},
+
+  {"id": 0, "name": "Alice", "game": "Persona 5", "arcana": "Death", "level": null, "user": "Persona ultimate de Tae Takemi"},
+
+  {"id": 0, "name": "Byakko", "game": "Persona 5", "arcana": "Temperance", "level": 45, "user": "Não informado"},
+  {"id": 0, "name": "Gabriel", "game": "Persona 5", "arcana": "Temperance", "level": 77, "user": "Não informado"},
+  {"id": 0, "name": "Ardha", "game": "Persona 5", "arcana": "Temperance", "level": null, "user": "Persona ultimate de Sadayo Kawakami"},
+
+  {"id": 0, "name": "Yoshitsune", "game": "Persona 5", "arcana": "Tower", "level": 79, "user": "Não informado"},
+  {"id": 0, "name": "Mara", "game": "Persona 5", "arcana": "Tower", "level": 73, "user": "Não informado"},
+  {"id": 0, "name": "Black Rider", "game": "Persona 5", "arcana": "Tower", "level": 59, "user": "Não informado"},
+  {"id": 0, "name": "Seth", "game": "Persona 5", "arcana": "Tower", "level": 51, "user": "Não informado"},
+  {"id": 0, "name": "Mada", "game": "Persona 5", "arcana": "Tower", "level": null, "user": "Persona ultimate de Shinya Oda"},
+
+  {"id": 0, "name": "Lilith", "game": "Persona 5", "arcana": "Moon", "level": 60, "user": "Não informado"},
+  {"id": 0, "name": "Tsukiyomi", "game": "Persona 5", "arcana": "Moon", "level": 50, "user": "Persona de DLC"},
+  {"id": 0, "name": "Girimehkala", "game": "Persona 5", "arcana": "Moon", "level": 44, "user": "Não informado"},
+  {"id": 0, "name": "Mothman", "game": "Persona 5", "arcana": "Moon", "level": 33, "user": "Não informado"},
+  {"id": 0, "name": "Nue", "game": "Persona 5", "arcana": "Moon", "level": 20, "user": "Não informado"},
+  {"id": 0, "name": "Onmoraki", "game": "Persona 5", "arcana": "Moon", "level": 12, "user": "Não informado"},
+  {"id": 0, "name": "Succubus", "game": "Persona 5", "arcana": "Moon", "level": 7, "user": "Não informado"},
+  {"id": 0, "name": "Sandalphon", "game": "Persona 5", "arcana": "Moon", "level": null, "user": "Persona ultimate de Yuuki Mishima"},
+
+  {"id": 0, "name": "Suzaku", "game": "Persona 5", "arcana": "Sun", "level": 16, "user": "Não informado"},
+  {"id": 0, "name": "Yurlungur", "game": "Persona 5", "arcana": "Sun", "level": 43, "user": "Não informado"},
+  {"id": 0, "name": "Horus", "game": "Persona 5", "arcana": "Sun", "level": 47, "user": "Não informado"},
+  {"id": 0, "name": "Asura-Ou", "game": "Persona 5", "arcana": "Sun", "level": 76, "user": "Persona ultimate de Toranosuke Yoshida"},
+
+  {"id": 0, "name": "Satan", "game": "Persona 5", "arcana": "Judgement", "level": 92, "user": "Não informado"},
+  {"id": 0, "name": "Michael", "game": "Persona 5", "arcana": "Judgement", "level": 87, "user": "Não informado"},
+  {"id": 0, "name": "Abaddon", "game": "Persona 5", "arcana": "Judgement", "level": 74, "user": "Não informado"},
+  {"id": 0, "name": "Yamata-no-Orochi", "game": "Persona 5", "arcana": "Judgement", "level": 64, "user": "Não informado"},
+  {"id": 0, "name": "Trumpeter", "game": "Persona 5", "arcana": "Judgement", "level": 59, "user": "Não informado"},
+  {"id": 0, "name": "Anubis", "game": "Persona 5", "arcana": "Judgement", "level": 37, "user": "Não informado"}
+]

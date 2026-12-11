@@ -1,0 +1,1943 @@
+[
+  {
+    "id": 1,
+    "name": "Houri",
+    "name_ocidental": "Fury",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 8,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooooo",
+      "resists": null,
+      "stats": {
+        "St": 7,
+        "Ma": 7,
+        "En": 11,
+        "Ag": 12,
+        "Lu": 6
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "Lullaby",
+        "-",
+        "Maragi",
+        "Love Whip",
+        "Crimson Sublation"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Urvashi",
+    "name_ocidental": "Ixl",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 14,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 13,
+        "Ma": 9,
+        "En": 15,
+        "Ag": 21,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Bufula",
+        "Mabufu",
+        "-",
+        "Sexy Dance",
+        "Mabufula",
+        "Needle Rush"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "Cu Chulainn",
+    "name_ocidental": "Lance",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 28,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oo-oooooo",
+      "resists": null,
+      "stats": {
+        "St": 21,
+        "Ma": 15,
+        "En": 27,
+        "Ag": 32,
+        "Lu": 12
+      },
+      "steps": {},
+      "skills": [
+        "Double Thrust",
+        "Magnara",
+        "Mamagna",
+        "Estoma",
+        "Outoma",
+        "Dragon Whirl"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Hermod",
+    "name_ocidental": "Hellion",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 35,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 26,
+        "Ma": 19,
+        "En": 32,
+        "Ag": 38,
+        "Lu": 15
+      },
+      "steps": {},
+      "skills": [
+        "Magaru",
+        "Garula",
+        "Magarula",
+        "-",
+        "Tackle",
+        "Infinite Spiral"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Varuna",
+    "name_ocidental": "Vora",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 47,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 33,
+        "Ma": 23,
+        "En": 42,
+        "Ag": 47,
+        "Lu": 18
+      },
+      "steps": {},
+      "skills": [
+        "Bufula",
+        "Mabufula",
+        "Mabufudyne",
+        "-",
+        "Water Wall",
+        "Mighty Wave"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Frey",
+    "name_ocidental": "Flare",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 59,
+    "user": "Não informado"
+  },
+  {
+    "id": 7,
+    "name": "Hanuman",
+    "name_ocidental": "Hannu",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 68,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-ooooo",
+      "resists": null,
+      "stats": {
+        "St": 45,
+        "Ma": 33,
+        "En": 57,
+        "Ag": 63,
+        "Lu": 28
+      },
+      "steps": {},
+      "skills": [
+        "Garula",
+        "Lightning Kick",
+        "Magarula",
+        "Magarudyne",
+        "Heavenly Cyclone",
+        "Triple Slice"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Ildanach",
+    "name_ocidental": "Ieuda",
+    "game": "Persona 1",
+    "arcana": "Magician",
+    "level": 80,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 53,
+        "Ma": 37,
+        "En": 67,
+        "Ag": 72,
+        "Lu": 32
+      },
+      "steps": {},
+      "skills": [
+        "Agidyne",
+        "Deathbound",
+        "Maragion",
+        "Maragidyne",
+        "Bright Judgement",
+        "Burning Spear"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "name": "Maso",
+    "name_ocidental": "Maria",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 5,
+    "user": "Persona inicial de Maki Sonomura",
+    "detalhes": {
+      "inherits": "-oooooo--",
+      "resists": null,
+      "stats": {
+        "St": 8,
+        "Ma": 10,
+        "En": 12,
+        "Ag": 9,
+        "Lu": 11
+      },
+      "steps": {},
+      "skills": [
+        "Bufu",
+        "Dia",
+        "Posumudi",
+        "Rapid Fire",
+        "Liftoma",
+        "Gentle Wave"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "name": "Ame no Uzume",
+    "name_ocidental": "Virgo",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 11,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 11,
+        "Ma": 13,
+        "En": 14,
+        "Ag": 6,
+        "Lu": 7
+      },
+      "steps": {},
+      "skills": [
+        "Media",
+        "Happy Dance",
+        "Agi",
+        "Paraladi",
+        "Diarama",
+        "Sexy Dance"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "name": "Sati",
+    "name_ocidental": "Crosscut",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 18,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooo--",
+      "resists": null,
+      "stats": {
+        "St": 16,
+        "Ma": 17,
+        "En": 17,
+        "Ag": 8,
+        "Lu": 11
+      },
+      "steps": {},
+      "skills": [
+        "Fire Wall",
+        "Dia",
+        "-",
+        "Diarama",
+        "Recarm",
+        "Azure Cessation"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "name": "Hathor",
+    "name_ocidental": "Deva",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 20,
+        "Ma": 22,
+        "En": 28,
+        "Ag": 10,
+        "Lu": 15
+      },
+      "steps": {},
+      "skills": [
+        "Patra",
+        "Nervundi",
+        "Love Whip",
+        "Alsanga",
+        "Mediarama",
+        "Hell Eyes"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "name": "Urdr",
+    "name_ocidental": "Wals",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 37,
+    "user": "Não informado"
+  },
+  {
+    "id": 14,
+    "name": "Tensen Nyannyan",
+    "name_ocidental": "Vixen",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 46,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 28,
+        "Ma": 33,
+        "En": 41,
+        "Ag": 18,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Needle Rush",
+        "Mediarama",
+        "Paraladi",
+        "-",
+        "Heat Wave",
+        "Samarecarm"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "name": "Usas",
+    "name_ocidental": "Chatz",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 53,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooo--",
+      "resists": null,
+      "stats": {
+        "St": 31,
+        "Ma": 34,
+        "En": 46,
+        "Ag": 21,
+        "Lu": 26
+      },
+      "steps": {},
+      "skills": [
+        "Posumudi",
+        "Patra",
+        "Myriad Arrows",
+        "Diarahan",
+        "-",
+        "Crimson Sublation"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "name": "Verdandi",
+    "name_ocidental": "Valzante",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 61,
+    "user": "Persona ultimate de Maki Sonomura",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 35,
+        "Ma": 41,
+        "En": 52,
+        "Ag": 25,
+        "Lu": 30
+      },
+      "steps": {},
+      "skills": [
+        "Media",
+        "Recarm",
+        "Diarama",
+        "Azure Cessation",
+        "Eternal White",
+        "Mediarahan"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "name": "Lakshmi",
+    "name_ocidental": "Rac Sha",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 70,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 38,
+        "Ma": 47,
+        "En": 59,
+        "Ag": 28,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Happy Dance",
+        "Nervundi",
+        "Water Wall",
+        "Samarecarm",
+        "Fire Wall",
+        "Recarmdra"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "name": "Skuld",
+    "name_ocidental": "Scrag",
+    "game": "Persona 1",
+    "arcana": "Priestess",
+    "level": 88,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 44,
+        "Ma": 57,
+        "En": 73,
+        "Ag": 34,
+        "Lu": 39
+      },
+      "steps": {},
+      "skills": [
+        "Mediarahan",
+        "Eternal Black",
+        "Samarecarm",
+        "Diarahan",
+        "-",
+        "Hieroglyphein"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "name": "Vesta",
+    "name_ocidental": "Vesta",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 6,
+    "user": "Persona inicial de Yukino Mayuzumi",
+    "detalhes": {
+      "inherits": "o-ooooooo",
+      "resists": null,
+      "stats": {
+        "St": 11,
+        "Ma": 11,
+        "En": 10,
+        "Ag": 7,
+        "Lu": 8
+      },
+      "steps": {},
+      "skills": [
+        "Frei",
+        "Dia",
+        "Zio",
+        "-",
+        "Crimson Sublation",
+        "Freila"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "name": "Mokosh",
+    "name_ocidental": "Rain",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 15,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oo-oooooo",
+      "resists": null,
+      "stats": {
+        "St": 17,
+        "Ma": 16,
+        "En": 15,
+        "Ag": 9,
+        "Lu": 16
+      },
+      "steps": {},
+      "skills": [
+        "Gry",
+        "Zio",
+        "Zan",
+        "-",
+        "Hell Drop",
+        "Fastball"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "name": "Arianrhod",
+    "name_ocidental": "Iron Bride",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 27,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 26,
+        "Ma": 25,
+        "En": 21,
+        "Ag": 11,
+        "Lu": 26
+      },
+      "steps": {},
+      "skills": [
+        "Mazan",
+        "-",
+        "Zionga",
+        "Twin Slash",
+        "-",
+        "Zanma"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "name": "Brigid",
+    "name_ocidental": "Brigit",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 30,
+        "Ma": 29,
+        "En": 25,
+        "Ag": 14,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Frei",
+        "Diarama",
+        "Freila",
+        "Freidyne",
+        "-",
+        "Azure Cessation"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "name": "Seioubo",
+    "name_ocidental": "Celes",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 44,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 34,
+        "Ma": 33,
+        "En": 29,
+        "Ag": 18,
+        "Lu": 39
+      },
+      "steps": {},
+      "skills": [
+        "Zanma",
+        "Alsanga",
+        "Freila",
+        "-",
+        "Darkness Nail",
+        "Western Blow"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "name": "Durga",
+    "name_ocidental": "Dorga",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 57,
+    "user": "Persona ultimate de Yukino Mayuzumi",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 41,
+        "Ma": 40,
+        "En": 36,
+        "Ag": 23,
+        "Lu": 49
+      },
+      "steps": {},
+      "skills": [
+        "Gryva",
+        "Eternal Black",
+        "Wolf Fang",
+        "-",
+        "Gokuraku Fall",
+        "Maziodyne"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "name": "Ishtar",
+    "name_ocidental": "Ishtal",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 65,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 45,
+        "Ma": 44,
+        "En": 40,
+        "Ag": 26,
+        "Lu": 55
+      },
+      "steps": {},
+      "skills": [
+        "Mazionga",
+        "-",
+        "Arrow Volley",
+        "Recarm",
+        "Ziodyne",
+        "Freidyne"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "name": "Kali",
+    "name_ocidental": "Kari",
+    "game": "Persona 1",
+    "arcana": "Empress",
+    "level": 85,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 44,
+        "Ma": 85,
+        "En": 39,
+        "Ag": 34,
+        "Lu": 70
+      },
+      "steps": {},
+      "skills": [
+        "Grydyne",
+        "-",
+        "Triple Slice",
+        "Diarahan",
+        "Magrydyne",
+        "Eternal Black"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "name": "Seimen Kongou",
+    "name_ocidental": "Starion",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 5,
+    "user": "Persona inicial do protagonista",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 12,
+        "Ma": 8,
+        "En": 5,
+        "Ag": 11,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Garu",
+        "Delyte",
+        "Makajam",
+        "Pulinpa",
+        "Magaru",
+        "Spin Kick"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "name": "Airgetlam",
+    "name_ocidental": "Pawn",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 12,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oo-oooooo",
+      "resists": null,
+      "stats": {
+        "St": 18,
+        "Ma": 9,
+        "En": 7,
+        "Ag": 16,
+        "Lu": 12
+      },
+      "steps": {},
+      "skills": [
+        "Magna",
+        "Paralama",
+        "Dormina",
+        "-",
+        "Mamagnara",
+        "Ichimonji Slash"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "name": "Brahma",
+    "name_ocidental": "Brax",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 23,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 27,
+        "Ma": 13,
+        "En": 10,
+        "Ag": 22,
+        "Lu": 18
+      },
+      "steps": {},
+      "skills": [
+        "Bufula",
+        "Liftoma",
+        "-",
+        "Mabufula",
+        "Deathtika",
+        "Rainbow Strike"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "name": "Marduk",
+    "name_ocidental": "Ug",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 34,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 40,
+        "Ma": 19,
+        "En": 14,
+        "Ag": 31,
+        "Lu": 24
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "Balzac",
+        "-",
+        "Maragion",
+        "Heat Wave",
+        "Tetrakarn"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "name": "Odin",
+    "name_ocidental": "Odin",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 43,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 53,
+        "Ma": 23,
+        "En": 18,
+        "Ag": 38,
+        "Lu": 28
+      },
+      "steps": {},
+      "skills": [
+        "Petra Eyes",
+        "Magnara",
+        "Petrama",
+        "-",
+        "Dragon Whirl",
+        "Magnadyne"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "name": "Baal",
+    "name_ocidental": "Bard",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 55,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oo-oooooo",
+      "resists": null,
+      "stats": {
+        "St": 63,
+        "Ma": 27,
+        "En": 22,
+        "Ag": 48,
+        "Lu": 32
+      },
+      "steps": {},
+      "skills": [
+        "Bufula",
+        "Makajam",
+        "Gentle Wave",
+        "-",
+        "Bufudyne",
+        "Bright Judgement"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "name": "Amen-Ra",
+    "name_ocidental": "Ra",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 62,
+    "user": "Persona ultimate do protagonista",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 68,
+        "Ma": 31,
+        "En": 26,
+        "Ag": 53,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "Agidyne",
+        "Shibaboo",
+        "Shuuraigeki",
+        "Azure Cessation",
+        "Hieroglyphein"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "name": "Vishnu",
+    "name_ocidental": "Ashura",
+    "game": "Persona 1",
+    "arcana": "Emperor",
+    "level": 86,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 86,
+        "Ma": 39,
+        "En": 34,
+        "Ag": 71,
+        "Lu": 44
+      },
+      "steps": {},
+      "skills": [
+        "Garula",
+        "Garudyne",
+        "Marin Karin",
+        "Magnadyne",
+        "Bufudyne",
+        "Earth Slicer"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "name": "Yama",
+    "name_ocidental": "Trickster",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 4,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 15,
+        "Ma": 17,
+        "En": 12,
+        "Ag": 15,
+        "Lu": 7
+      },
+      "steps": {},
+      "skills": [
+        "Ichimonji Slash",
+        "Rakukaja",
+        "-",
+        "Alsanga",
+        "Hamaon",
+        "Tarukaja"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "name": "Aizen Myouou",
+    "name_ocidental": "Voodoo",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 6,
+    "user": "Persona inicial de Kei Nanjo",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 10,
+        "Ma": 12,
+        "En": 9,
+        "Ag": 5,
+        "Lu": 7
+      },
+      "steps": {},
+      "skills": [
+        "Hama",
+        "Candy Voice",
+        "Sukukaja",
+        "Fist of Fury",
+        "Makakaja",
+        "Eternal White"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "name": "Shouki",
+    "name_ocidental": "Shogi",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 17,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 15,
+        "Ma": 20,
+        "En": 17,
+        "Ag": 10,
+        "Lu": 16
+      },
+      "steps": {},
+      "skills": [
+        "Tarunda",
+        "Estoma",
+        "Destruction Smash",
+        "-",
+        "Paral Eyes",
+        "Rakunda"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "name": "Ogma",
+    "name_ocidental": "Omah",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 25,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-ooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 18,
+        "Ma": 34,
+        "En": 24,
+        "Ag": 13,
+        "Lu": 20
+      },
+      "steps": {},
+      "skills": [
+        "Heat Wave",
+        "-",
+        "Sukunda",
+        "Dekunda",
+        "-",
+        "Crimson Sublation"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "name": "Take-Mikazuchi",
+    "name_ocidental": "Mephisto",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 39,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 26,
+        "Ma": 45,
+        "En": 35,
+        "Ag": 21,
+        "Lu": 28
+      },
+      "steps": {},
+      "skills": [
+        "Sanraigeki",
+        "Dekaja",
+        "-",
+        "Hamaon",
+        "-",
+        "Wolf Fang"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "name": "Thor",
+    "name_ocidental": "Thor",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 52,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 30,
+        "Ma": 55,
+        "En": 45,
+        "Ag": 25,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Mazionga",
+        "-",
+        "Tetraja",
+        "Ziodyne",
+        "-",
+        "Earth Slicer"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "name": "Fuhedi Mergane",
+    "name_ocidental": "Bucho",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 74,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 40,
+        "Ma": 71,
+        "En": 61,
+        "Ag": 35,
+        "Lu": 49
+      },
+      "steps": {},
+      "skills": [
+        "Shuuraigeki",
+        "-",
+        "Rakunda",
+        "-",
+        "Arrow Volley",
+        "Makarakarn"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "name": "Indra",
+    "name_ocidental": "Endora",
+    "game": "Persona 1",
+    "arcana": "Hierophant",
+    "level": 89,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 45,
+        "Ma": 83,
+        "En": 73,
+        "Ag": 40,
+        "Lu": 58
+      },
+      "steps": {},
+      "skills": [
+        "Mahama",
+        "-",
+        "Burning Spear",
+        "Sanraigeki",
+        "Dekaja",
+        "Maziodyne"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "name": "Nike",
+    "name_ocidental": "Nike",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 7,
+    "user": "Persona inicial de Eriko Kirishima",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 10,
+        "Ma": 6,
+        "En": 5,
+        "Ag": 13,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Kouha",
+        "Dia",
+        "Rakukaja",
+        "-",
+        "Mighty Wave",
+        "Eastern Impact"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "name": "Phaleg",
+    "name_ocidental": "Halo",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 18,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooo--",
+      "resists": null,
+      "stats": {
+        "St": 16,
+        "Ma": 11,
+        "En": 7,
+        "Ag": 22,
+        "Lu": 17
+      },
+      "steps": {},
+      "skills": [
+        "Twin Slash",
+        "Tarunda",
+        "-",
+        "Mediarama",
+        "Tetraja",
+        "Crimson Sublation"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "name": "Azrael",
+    "name_ocidental": "Azreal",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooooooo-",
+      "resists": null,
+      "stats": {
+        "St": 24,
+        "Ma": 19,
+        "En": 14,
+        "Ag": 43,
+        "Lu": 27
+      },
+      "steps": {},
+      "skills": [
+        "Wing Flap",
+        "Baikouha",
+        "Frenzy Song",
+        "Recarmdra",
+        "Tarukaja",
+        "Dark Verdict"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "name": "Armaiti",
+    "name_ocidental": "Allmighty",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 55,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 32,
+        "Ma": 27,
+        "En": 22,
+        "Ag": 58,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Gokuraku Fall",
+        "Mediarahan",
+        "-",
+        "Dekunda",
+        "Makouha",
+        "Petra Eyes"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "name": "Yamaoka",
+    "name_ocidental": "Alfred",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 60,
+    "user": "Persona ultimate de Kei Nanjo",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 50,
+        "Ma": 29,
+        "En": 24,
+        "Ag": 61,
+        "Lu": 75
+      },
+      "steps": {},
+      "skills": [
+        "Lullaby",
+        "Love Whip",
+        "Diarahan",
+        "Makarakarn",
+        "Makouha",
+        "Deadly Fist"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "name": "Michael",
+    "name_ocidental": "St. Michael",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 62,
+    "user": "Persona ultimate de Eriko Kirishima",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 51,
+        "Ma": 31,
+        "En": 33,
+        "Ag": 65,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Deathbound",
+        "Tarukaja",
+        "Makouha",
+        "Paral Eyes",
+        "Dekaja",
+        "Tetrakarn"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "name": "Satan",
+    "name_ocidental": "Dark Angel",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 79,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 36,
+        "Ma": 37,
+        "En": 32,
+        "Ag": 76,
+        "Lu": 52
+      },
+      "steps": {},
+      "skills": [
+        "Bright Judgement",
+        "-",
+        "Dark Verdict",
+        "-",
+        "Megidolaon",
+        "Samarecarm"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "name": "Vohu Manah",
+    "name_ocidental": "Abracab",
+    "game": "Persona 1",
+    "arcana": "Judgement",
+    "level": 94,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooooo--",
+      "resists": null,
+      "stats": {
+        "St": 48,
+        "Ma": 43,
+        "En": 38,
+        "Ag": 87,
+        "Lu": 61
+      },
+      "steps": {},
+      "skills": [
+        "Makouha",
+        "Binal Strike",
+        "-",
+        "Mahama",
+        "Hieroglyphein",
+        "Mediarahan"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "name": "Hel",
+    "name_ocidental": "Hera",
+    "game": "Persona 1",
+    "arcana": "Death",
+    "level": 34,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 19,
+        "Ma": 15,
+        "En": 36,
+        "Ag": 31,
+        "Lu": 41
+      },
+      "steps": {},
+      "skills": [
+        "Eiha",
+        "Marin Karin",
+        "Liftoma",
+        "Slumpa",
+        "-",
+        "Hell Eyes"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "name": "Ankou",
+    "name_ocidental": "Inferno",
+    "game": "Persona 1",
+    "arcana": "Death",
+    "level": 44,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 23,
+        "Ma": 18,
+        "En": 44,
+        "Ag": 39,
+        "Lu": 49
+      },
+      "steps": {},
+      "skills": [
+        "Baeiha",
+        "Decover",
+        "Doroid",
+        "-",
+        "Deathtika",
+        "Earth Slicer"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "name": "Mot",
+    "name_ocidental": "Mondo",
+    "game": "Persona 1",
+    "arcana": "Death",
+    "level": 58,
+    "user": "Persona ultimate de Reiji Kido",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 29,
+        "Ma": 24,
+        "En": 55,
+        "Ag": 50,
+        "Lu": 60
+      },
+      "steps": {},
+      "skills": [
+        "Maeiha",
+        "Wolvaan",
+        "-",
+        "Makajam",
+        "Petra Eyes",
+        "Deadly Fist"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "name": "Bres",
+    "name_ocidental": "Guni",
+    "game": "Persona 1",
+    "arcana": "Devil",
+    "level": 10,
+    "user": "Persona inicial de Reiji Kido",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 15,
+        "Ma": 20,
+        "En": 13,
+        "Ag": 18,
+        "Lu": 24
+      },
+      "steps": {},
+      "skills": [
+        "Twin Slash",
+        "Balzac",
+        "Eiha",
+        "Quikka",
+        "Makajam",
+        "Eastern Impact"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "name": "Loki",
+    "name_ocidental": "Loki",
+    "game": "Persona 1",
+    "arcana": "Devil",
+    "level": 51,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 20,
+        "Ma": 33,
+        "En": 25,
+        "Ag": 30,
+        "Lu": 44
+      },
+      "steps": {},
+      "skills": [
+        "Baeiha",
+        "Wolvaan",
+        "Marin Karin",
+        "Bind Voice",
+        "Mador",
+        "Fist of Fury"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "name": "Beelzebub",
+    "name_ocidental": "Beezlebum",
+    "game": "Persona 1",
+    "arcana": "Devil",
+    "level": 77,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 31,
+        "Ma": 51,
+        "En": 36,
+        "Ag": 41,
+        "Lu": 64
+      },
+      "steps": {},
+      "skills": [
+        "Genocide Fan",
+        "Mamudo",
+        "Crystal Wall",
+        "Nervma",
+        "Deathtika",
+        "Moon Shatterer"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "name": "Lucifer",
+    "name_ocidental": "Lucifer",
+    "game": "Persona 1",
+    "arcana": "Devil",
+    "level": 99,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 40,
+        "Ma": 64,
+        "En": 45,
+        "Ag": 50,
+        "Lu": 82
+      },
+      "steps": {},
+      "skills": [
+        "Maeiha",
+        "Hell Drop",
+        "Mamudo",
+        "-",
+        "Hell Eyes",
+        "Dark Verdict"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "name": "Nyarlathotep",
+    "name_ocidental": "Massacre",
+    "game": "Persona 1",
+    "arcana": "Tower",
+    "level": 66,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 65,
+        "Ma": 60,
+        "En": 36,
+        "Ag": 31,
+        "Lu": 52
+      },
+      "steps": {},
+      "skills": [
+        "Slumpa",
+        "Mudoon",
+        "Decover",
+        "Shibaboo",
+        "Outoma",
+        "Thunder Kick"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "name": "Amatsu Mikaboshi",
+    "name_ocidental": "Shaa",
+    "game": "Persona 1",
+    "arcana": "Tower",
+    "level": 88,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 83,
+        "Ma": 78,
+        "En": 43,
+        "Ag": 39,
+        "Lu": 68
+      },
+      "steps": {},
+      "skills": [
+        "Dormina",
+        "Mamudo",
+        "Delyte",
+        "Makajam",
+        "Decover",
+        "Lightning Kick"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "name": "Quetzalcoatl",
+    "name_ocidental": "Hive",
+    "game": "Persona 1",
+    "arcana": "World",
+    "level": 17,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 16,
+        "Ma": 27,
+        "En": 11,
+        "Ag": 10,
+        "Lu": 14
+      },
+      "steps": {},
+      "skills": [
+        "Stun Bite",
+        "Frei",
+        "Traesto",
+        "Crimson Sublation",
+        "-",
+        "Mazanma"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "name": "Illuyanka",
+    "name_ocidental": "Leviathan",
+    "game": "Persona 1",
+    "arcana": "World",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-ooooo",
+      "resists": null,
+      "stats": {
+        "St": 28,
+        "Ma": 48,
+        "En": 17,
+        "Ag": 15,
+        "Lu": 20
+      },
+      "steps": {},
+      "skills": [
+        "Poison Breath",
+        "Gryva",
+        "Virus Bite",
+        "-",
+        "Bonecrusher",
+        "Megidola"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "name": "Seiryuu",
+    "name_ocidental": "St. Dragon",
+    "game": "Persona 1",
+    "arcana": "World",
+    "level": 49,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 33,
+        "Ma": 63,
+        "En": 28,
+        "Ag": 24,
+        "Lu": 30
+      },
+      "steps": {},
+      "skills": [
+        "Ice Breath",
+        "Zanma",
+        "Stun Claw",
+        "Ziodyne",
+        "Earthly Vortex",
+        "Mabufudyne"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "name": "Mucalinda",
+    "name_ocidental": "Borax",
+    "game": "Persona 1",
+    "arcana": "World",
+    "level": 76,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 51,
+        "Ma": 83,
+        "En": 40,
+        "Ag": 35,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Zionga",
+        "Freidyne",
+        "-",
+        "Crystal Wall",
+        "Bright Judgement",
+        "Magrydyne"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "name": "Shokuin",
+    "name_ocidental": "Zuma",
+    "game": "Persona 1",
+    "arcana": "World",
+    "level": 97,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 63,
+        "Ma": 99,
+        "En": 51,
+        "Ag": 44,
+        "Lu": 54
+      },
+      "steps": {},
+      "skills": [
+        "Fog Breath",
+        "Fire Breath",
+        "Ice Breath",
+        "Gokuraku Fall",
+        "Poison Breath",
+        "Megidolaon"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "name": "Eros",
+    "name_ocidental": "Eros",
+    "game": "Persona 1",
+    "arcana": "Lovers",
+    "level": 1,
+    "user": "Persona inicial de Lisa Silverman"
+  },
+  {
+    "id": 66,
+    "name": "Pixie",
+    "name_ocidental": "Pixie",
+    "game": "Persona 1",
+    "arcana": "Lovers",
+    "level": 2,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-ooooo",
+      "resists": null,
+      "stats": {
+        "St": 5,
+        "Ma": 10,
+        "En": 7,
+        "Ag": 16,
+        "Lu": 18
+      },
+      "steps": {},
+      "skills": [
+        "Dia",
+        "Garu",
+        "Happy Dance",
+        "Zio",
+        "Twinkle Punch",
+        "Zionga"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "name": "Ogun",
+    "name_ocidental": "Shaman",
+    "game": "Persona 1",
+    "arcana": "Chariot",
+    "level": 6,
+    "user": "Persona inicial de Masao Inaba",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 18,
+        "Ma": 10,
+        "En": 8,
+        "Ag": 5,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Tackle",
+        "Flurry Stab",
+        "Gry",
+        "-",
+        "Magry",
+        "Mazio"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "name": "Lilim",
+    "name_ocidental": "Remy",
+    "game": "Persona 1",
+    "arcana": "Moon",
+    "level": 21,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 13,
+        "Ma": 18,
+        "En": 18,
+        "Ag": 17,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Poisma",
+        "Slumpa",
+        "Toxic Sting",
+        "Mudo",
+        "Candy Voice",
+        "Nervma"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "name": "Otohime",
+    "name_ocidental": "Viper",
+    "game": "Persona 1",
+    "arcana": "Strength",
+    "level": 50,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 48,
+        "Ma": 63,
+        "En": 32,
+        "Ag": 25,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Candy Voice",
+        "Traesto",
+        "Nervundi",
+        "Water Wall",
+        "Tarukaja",
+        "Gentle Wave"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2442 @@
+[
+  {
+    "id": 0,
+    "name": "Tengu",
+    "game": "Persona 2",
+    "arcana": "Magician",
+    "level": 16,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------nx---ss-ss",
+      "stats": {
+        "St": 14,
+        "Ma": 12,
+        "En": 15,
+        "Ag": 13,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Killer Wind",
+        "Illuzone",
+        "Heat Wave",
+        "-",
+        "Gry",
+        "Recarm",
+        "-",
+        "Deathbound",
+        "Thunder Baptism"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Agrippa",
+    "game": "Persona 2",
+    "arcana": "Magician",
+    "level": 31,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "wwwwwSSSSSSSSSSSS",
+      "stats": {
+        "St": 22,
+        "Ma": 24,
+        "En": 31,
+        "Ag": 21,
+        "Lu": 25
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "Poisma",
+        "-",
+        "Zanma",
+        "Maragion",
+        "-",
+        "Summon Spirits",
+        "Mudoon",
+        "Stagnant Air"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Abe no Seimei",
+    "game": "Persona 2",
+    "arcana": "Magician",
+    "level": 41,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "xxxxxrrrrrrrrrrrr",
+      "stats": {
+        "St": 31,
+        "Ma": 29,
+        "En": 40,
+        "Ag": 32,
+        "Lu": 31
+      },
+      "steps": {},
+      "skills": [
+        "Summon Spirits",
+        "-",
+        "Dream Needle",
+        "Hamaon",
+        "Magic Seal",
+        "Tetrakarn",
+        "-",
+        "Grydyne",
+        "Pressure Needle",
+        "-",
+        "Death Spirit"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Manannan",
+    "game": "Persona 2",
+    "arcana": "Magician",
+    "level": 49,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xr-----ss-ss",
+      "stats": {
+        "St": 36,
+        "Ma": 35,
+        "En": 46,
+        "Ag": 41,
+        "Lu": 37
+      },
+      "steps": {},
+      "skills": [
+        "Heat Wave",
+        "-",
+        "Fear Torrent",
+        "Balzac",
+        "-",
+        "Deathbound",
+        "Makakaja",
+        "Malaquadyne",
+        "Holy Light"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Isis",
+    "game": "Persona 2",
+    "arcana": "Magician",
+    "level": 54,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "xxxxxrrrrrrrrrrrr",
+      "stats": {
+        "St": 37,
+        "Ma": 39,
+        "En": 52,
+        "Ag": 46,
+        "Lu": 41
+      },
+      "steps": {},
+      "skills": [
+        "Magnadyne",
+        "Me Patra",
+        "Makarakarn",
+        "-",
+        "Ziodyne",
+        "Mamagnadyne",
+        "-",
+        "Megidola",
+        "Earth's Anger"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Tensen Nyannyan",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 27,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------ss-rr",
+      "stats": {
+        "St": 22,
+        "Ma": 20,
+        "En": 27,
+        "Ag": 24,
+        "Lu": 26
+      },
+      "steps": {},
+      "skills": [
+        "Needle Rush",
+        "-",
+        "Me Patra",
+        "Mediarama",
+        "Mirage",
+        "Dream Needle",
+        "-",
+        "Marin Karin",
+        "Recarm"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Sif",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 34,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------nx-r-ss-ss",
+      "stats": {
+        "St": 29,
+        "Ma": 26,
+        "En": 30,
+        "Ag": 33,
+        "Lu": 29
+      },
+      "steps": {},
+      "skills": [
+        "Zio",
+        "-",
+        "Tetraja",
+        "Diarama",
+        "Thunder Baptism",
+        "-",
+        "Kotoludi",
+        "Hypnotic Waves",
+        "Tarukaja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Parvati",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 43,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nx-ss",
+      "stats": {
+        "St": 34,
+        "Ma": 31,
+        "En": 43,
+        "Ag": 39,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Diarama",
+        "-",
+        "Mahama",
+        "Kotoludi",
+        "Recarm",
+        "Samakaja",
+        "-",
+        "Bufudyne",
+        "Makakaja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Izanami",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 51,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------n-----nn-ss",
+      "stats": {
+        "St": 33,
+        "Ma": 38,
+        "En": 56,
+        "Ag": 45,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Mirage",
+        "Diarahan",
+        "Heartfelt Prayer",
+        "Fear Torrent",
+        "-",
+        "Heavenly Dance",
+        "-",
+        "Malaquadyne",
+        "Mediarahan"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hathor",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 55,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nn-ss",
+      "stats": {
+        "St": 44,
+        "Ma": 47,
+        "En": 51,
+        "Ag": 46,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Zanma",
+        "Marin Karin",
+        "Mediarama",
+        "-",
+        "-",
+        "High Pressure",
+        "-",
+        "Estoma",
+        "Tetrakarn"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Lakshmi",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 64,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------ns-ss",
+      "stats": {
+        "St": 41,
+        "Ma": 46,
+        "En": 56,
+        "Ag": 53,
+        "Lu": 71
+      },
+      "steps": {},
+      "skills": [
+        "Diarahan",
+        "Rakukaja",
+        "-",
+        "Zandyne",
+        "Samarecarm",
+        "Mediarahan",
+        "-",
+        "Brave Dance",
+        "Trafuri"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Scathach",
+    "game": "Persona 2",
+    "arcana": "Priestess",
+    "level": 64,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "r---r-------nn-nn",
+      "stats": {
+        "St": 56,
+        "Ma": 50,
+        "En": 54,
+        "Ag": 55,
+        "Lu": 52
+      },
+      "steps": {},
+      "skills": [
+        "Garudyne",
+        "Wall of Air",
+        "Tetraja",
+        "-",
+        "Spiral Shot",
+        "Me Patra",
+        "-",
+        "Senpu Jin",
+        "Heat Wave",
+        "-",
+        "Tir Na Nogg"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Vesta",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 5,
+    "user": "Persona inicial de Yukino Mayuzumi",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----rx--x-s---ss",
+      "stats": {
+        "St": 7,
+        "Ma": 8,
+        "En": 5,
+        "Ag": 6,
+        "Lu": 5
+      },
+      "steps": {},
+      "skills": [
+        "Agi",
+        "-",
+        "Dormina",
+        "-",
+        "Zio",
+        "-",
+        "-",
+        "Maragi",
+        "Frei"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Arianrhod",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 15,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "SSSSSwwwwwww--w--",
+      "stats": {
+        "St": 18,
+        "Ma": 13,
+        "En": 12,
+        "Ag": 15,
+        "Lu": 13
+      },
+      "steps": {},
+      "skills": [
+        "Straight Slash",
+        "Zan",
+        "-",
+        "Dia",
+        "Hama",
+        "Wind Slash",
+        "-",
+        "Zionga",
+        "Mahama"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Nemesis",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 24,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------ss-nn",
+      "stats": {
+        "St": 18,
+        "Ma": 25,
+        "En": 19,
+        "Ag": 22,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Aques",
+        "-",
+        "Marvelous Dance",
+        "-",
+        "Triple Down",
+        "Estoma",
+        "Media",
+        "Marin Karin",
+        "Gryva"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Seioubo",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "wwwwwSSSSSSSSSSSS",
+      "stats": {
+        "St": 27,
+        "Ma": 31,
+        "En": 35,
+        "Ag": 29,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Zanma",
+        "Dream Needle",
+        "-",
+        "Tarukaja",
+        "Holy Light",
+        "Heartfelt Prayer",
+        "-",
+        "Freila",
+        "Megido"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Rinok",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 48,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------xd---ss-ss",
+      "stats": {
+        "St": 44,
+        "Ma": 46,
+        "En": 37,
+        "Ag": 40,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Maha Magnus",
+        "Fata Morgana",
+        "-",
+        "Straight Slash",
+        "Refresh Ring",
+        "Wall of Earth",
+        "-",
+        "Magma Drop",
+        "Baptism by Thunder"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Durga",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 44,
+    "user": "Persona ultimate de Yukino Mayuzumi",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----dx--w-nns---",
+      "stats": {
+        "St": 43,
+        "Ma": 40,
+        "En": 34,
+        "Ag": 37,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Ziodyne",
+        "-",
+        "Sonic Bullet",
+        "Fiery Fury",
+        "Mamudo",
+        "-",
+        "Gryva",
+        "Thunder Inferno",
+        "Freila"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kali",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 61,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----dx--w-nns---",
+      "stats": {
+        "St": 60,
+        "Ma": 51,
+        "En": 44,
+        "Ag": 57,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Grydyne",
+        "Cursed Name",
+        "-",
+        "Diarahan",
+        "Deathbound",
+        "-",
+        "Megidola",
+        "Nuclear Missile",
+        "Thunderous Fury"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Gaia",
+    "game": "Persona 2",
+    "arcana": "Empress",
+    "level": 72,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--------n---nn-ss",
+      "stats": {
+        "St": 55,
+        "Ma": 70,
+        "En": 64,
+        "Ag": 58,
+        "Lu": 52
+      },
+      "steps": {},
+      "skills": [
+        "Earth's Anger",
+        "Tetrakarn",
+        "Mediarama",
+        "-",
+        "Myriad Arrows",
+        "-",
+        "Mamagnadyne",
+        "Omega Cluster",
+        "Freidyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Airgetlam",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 9,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------xS---ss-ss",
+      "stats": {
+        "St": 11,
+        "Ma": 9,
+        "En": 10,
+        "Ag": 9,
+        "Lu": 8
+      },
+      "steps": {},
+      "skills": [
+        "Magna",
+        "-",
+        "Kotoludi",
+        "Straight Slash",
+        "Tetraja",
+        "-",
+        "Pulinpa",
+        "Mamagna",
+        "Thunderous Fury"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Marduk",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 28,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----nx-----ss-ss",
+      "stats": {
+        "St": 29,
+        "Ma": 27,
+        "En": 20,
+        "Ag": 23,
+        "Lu": 24
+      },
+      "steps": {},
+      "skills": [
+        "Flame Cut",
+        "Agilao",
+        "Posumudi",
+        "Balzac",
+        "-",
+        "Twin Slash",
+        "-",
+        "Maragion",
+        "Freila"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Baal",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 37,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xd-----ss-ss",
+      "stats": {
+        "St": 24,
+        "Ma": 28,
+        "En": 47,
+        "Ag": 31,
+        "Lu": 29
+      },
+      "steps": {},
+      "skills": [
+        "Waterspout",
+        "-",
+        "Ice Breath",
+        "Recarm",
+        "Fear Torrent",
+        "-",
+        "Mediarama",
+        "Photon Cannon",
+        "Megidola"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Huracan",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 49,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------dx---ss-ss",
+      "stats": {
+        "St": 40,
+        "Ma": 38,
+        "En": 41,
+        "Ag": 35,
+        "Lu": 37
+      },
+      "steps": {},
+      "skills": [
+        "Wind Slash",
+        "-",
+        "Pulinpa",
+        "Dekaja",
+        "Thunder Baptism",
+        "-",
+        "Heat Wave",
+        "Recarmdra",
+        "Tarukaja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Indra",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 50,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------nx-r-ss-ss",
+      "stats": {
+        "St": 47,
+        "Ma": 38,
+        "En": 39,
+        "Ag": 45,
+        "Lu": 38
+      },
+      "steps": {},
+      "skills": [
+        "Blade of Fury",
+        "-",
+        "Zionga",
+        "Thunderous Fury",
+        "Magarudyne",
+        "-",
+        "Rakukaja",
+        "Ziodyne",
+        "Thunder Baptism",
+        "-",
+        "4 Shura Slash"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Odin",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 55,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "wwwwwnnnnnnnnnnnn",
+      "stats": {
+        "St": 45,
+        "Ma": 47,
+        "En": 53,
+        "Ag": 44,
+        "Lu": 42
+      },
+      "steps": {},
+      "skills": [
+        "Thunder Baptism",
+        "-",
+        "Mudoon",
+        "Deathbound",
+        "-",
+        "Grydyne",
+        "Makakaja",
+        "Dark Verdict",
+        "Omega Cluster",
+        "-",
+        "Ragnarok"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Lugh",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 72,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "r---r-------nn-nn",
+      "stats": {
+        "St": 64,
+        "Ma": 58,
+        "En": 62,
+        "Ag": 56,
+        "Lu": 59
+      },
+      "steps": {},
+      "skills": [
+        "Straight Slash",
+        "-",
+        "Maha Garudyne",
+        "-",
+        "De Kaja",
+        "-",
+        "Death Bound",
+        "Divine Judgement",
+        "Hieros Glupaine",
+        "-",
+        "Tir Na Nogg"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Vishnu",
+    "game": "Persona 2",
+    "arcana": "Emperor",
+    "level": 86,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "ssssssssssssnnsnn",
+      "stats": {
+        "St": 73,
+        "Ma": 69,
+        "En": 75,
+        "Ag": 68,
+        "Lu": 70
+      },
+      "steps": {},
+      "skills": [
+        "Maragion",
+        "-",
+        "Icy Fury",
+        "Bufudyne",
+        "Diarahan",
+        "-",
+        "Hamaon",
+        "Megidolaon",
+        "Stiti",
+        "-",
+        "Trimurti",
+        "Ohm"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Xuanzang",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 15,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------ss-nn",
+      "stats": {
+        "St": 12,
+        "Ma": 14,
+        "En": 20,
+        "Ag": 15,
+        "Lu": 10
+      },
+      "steps": {},
+      "skills": [
+        "Media",
+        "-",
+        "Mafui",
+        "Illuzone",
+        "Holy Light",
+        "Me Patra",
+        "-",
+        "Diarama",
+        "Gry"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Umayadono-Ouji",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 23,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-r-r--------ss-ss",
+      "stats": {
+        "St": 18,
+        "Ma": 18,
+        "En": 22,
+        "Ag": 19,
+        "Lu": 26
+      },
+      "steps": {},
+      "skills": [
+        "Dormina",
+        "Feral Claw",
+        "-",
+        "Pulinpa",
+        "Diarama",
+        "-",
+        "Trafuri",
+        "Estoma",
+        "Stun Claw"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Sakya",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "ssssssssssssnnsnn",
+      "stats": {
+        "St": 21,
+        "Ma": 22,
+        "En": 32,
+        "Ag": 24,
+        "Lu": 28
+      },
+      "steps": {},
+      "skills": [
+        "Holy Light",
+        "Mafui",
+        "-",
+        "-",
+        "Recarm",
+        "Tetrakarn",
+        "Hypnotic Waves",
+        "Nirvana",
+        "Makarakarn"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Yama",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 38,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--------n---nn-ss",
+      "stats": {
+        "St": 34,
+        "Ma": 32,
+        "En": 37,
+        "Ag": 31,
+        "Lu": 29
+      },
+      "steps": {},
+      "skills": [
+        "Blade of Fury",
+        "Kotoludi",
+        "-",
+        "Mahama",
+        "Mamudo",
+        "Posumudi",
+        "-",
+        "Dark Verdict",
+        "Tarukaja",
+        "-",
+        "4 Shura Slash"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Mithra",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 53,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xd-----ss-ss",
+      "stats": {
+        "St": 45,
+        "Ma": 48,
+        "En": 43,
+        "Ag": 43,
+        "Lu": 44
+      },
+      "steps": {},
+      "skills": [
+        "Venom Bite",
+        "Pulinpa",
+        "-",
+        "Photon Cannon",
+        "Fear Torrent",
+        "Megidola",
+        "-",
+        "Trafuri",
+        "Tetraja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Varuna",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 59,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------n-----nn-ss",
+      "stats": {
+        "St": 44,
+        "Ma": 46,
+        "En": 55,
+        "Ag": 53,
+        "Lu": 49
+      },
+      "steps": {},
+      "skills": [
+        "Dormina",
+        "Tetraja",
+        "Malaquadyne",
+        "-",
+        "Makarakarn",
+        "Spinning Shot",
+        "-",
+        "Samsara",
+        "Mediarama",
+        "-",
+        "4 Shura Slash"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Brahma",
+    "game": "Persona 2",
+    "arcana": "Hierophant",
+    "level": 67,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "xxxxxrrrrrrrrrrrr",
+      "stats": {
+        "St": 49,
+        "Ma": 47,
+        "En": 66,
+        "Ag": 57,
+        "Lu": 60
+      },
+      "steps": {},
+      "skills": [
+        "Bufudyne",
+        "Samsara",
+        "-",
+        "Samarecarm",
+        "Samakaja",
+        "-",
+        "Megidolaon",
+        "Alpha Blaster",
+        "Suristi",
+        "-",
+        "Trimurti",
+        "Ohm"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Phaleg",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 7,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nx-ss",
+      "stats": {
+        "St": 6,
+        "Ma": 6,
+        "En": 5,
+        "Ag": 5,
+        "Lu": 5
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Double Pierce",
+        "-",
+        "Malaqua",
+        "-",
+        "Hama",
+        "Zio",
+        "Waterspout",
+        "Patra"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Angel",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 18,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nx-ss",
+      "stats": {
+        "St": 14,
+        "Ma": 14,
+        "En": 14,
+        "Ag": 14,
+        "Lu": 15
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Dia",
+        "Zan",
+        "Malaqua",
+        "-",
+        "Aques",
+        "-",
+        "Hama",
+        "Media"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Principality",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nx-ss",
+      "stats": {
+        "St": 23,
+        "Ma": 23,
+        "En": 23,
+        "Ag": 23,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Magnara",
+        "-",
+        "Media",
+        "Heat Wave",
+        "Kotoludi",
+        "Mamagnara",
+        "-",
+        "Mahama",
+        "Holy Light"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Melchizedek",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 43,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------rx-ss",
+      "stats": {
+        "St": 34,
+        "Ma": 35,
+        "En": 34,
+        "Ag": 34,
+        "Lu": 34
+      },
+      "steps": {},
+      "skills": [
+        "Garula",
+        "-",
+        "Double Pierce",
+        "Garudyne",
+        "-",
+        "Media",
+        "Mahama",
+        "Magarudyne",
+        "Hurricane"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Armati",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 48,
+    "user": "Não informado"
+  },
+  {
+    "id": 0,
+    "name": "Throne",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 53,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nx-ss",
+      "stats": {
+        "St": 43,
+        "Ma": 42,
+        "En": 42,
+        "Ag": 42,
+        "Lu": 42
+      },
+      "steps": {},
+      "skills": [
+        "Double Pierce",
+        "-",
+        "Maragidyne",
+        "Hamaon",
+        "-",
+        "Posumudi",
+        "Firestorm",
+        "High Pressure",
+        "Makarakarn"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Michael",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 83,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "xxxxxrrrrrrrrrrrr",
+      "stats": {
+        "St": 74,
+        "Ma": 61,
+        "En": 76,
+        "Ag": 64,
+        "Lu": 68
+      },
+      "steps": {},
+      "skills": [
+        "Hieroglyphein",
+        "-",
+        "-",
+        "Megidolaon",
+        "-",
+        "Samarecarm",
+        "Hamaon",
+        "Omni Dimension",
+        "Asteroid Bomb"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Satan",
+    "game": "Persona 2",
+    "arcana": "Judgement",
+    "level": 96,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "rrrrrxxxxxxxwwxww",
+      "stats": {
+        "St": 90,
+        "Ma": 84,
+        "En": 70,
+        "Ag": 76,
+        "Lu": 75
+      },
+      "steps": {},
+      "skills": [
+        "Grydyne",
+        "-",
+        "Bright Judgement",
+        "Photon Cannon",
+        "-",
+        "Alpha Blaster",
+        "-",
+        "Megidolaon",
+        "Nirvana",
+        "-",
+        "Armageddon"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Rhadamanthus",
+    "game": "Persona 2",
+    "arcana": "Death",
+    "level": 1,
+    "user": "Persona inicial de Eikichi Mishina",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------------n-ss",
+      "stats": {
+        "St": 3,
+        "Ma": 4,
+        "En": 3,
+        "Ag": 2,
+        "Lu": 3
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Straight Slash",
+        "-",
+        "Mudo",
+        "-",
+        "Zan",
+        "-",
+        "Malaqua",
+        "Aques"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Rhadamanthus Prime",
+    "game": "Persona 2",
+    "arcana": "Death",
+    "level": 32,
+    "user": "Persona prime de Eikichi Mishina",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------------n-ss",
+      "stats": {
+        "St": 29,
+        "Ma": 37,
+        "En": 26,
+        "Ag": 25,
+        "Lu": 22
+      },
+      "steps": {},
+      "skills": [
+        "Aques",
+        "Ice Blade",
+        "-",
+        "Malaques",
+        "Tetraja",
+        "Zanma",
+        "-",
+        "Mamudo",
+        "Straight Slash"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hades",
+    "game": "Persona 2",
+    "arcana": "Death",
+    "level": 57,
+    "user": "Persona ultimate de Eikichi Mishina",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xn--s-wnx-nn",
+      "stats": {
+        "St": 44,
+        "Ma": 46,
+        "En": 54,
+        "Ag": 42,
+        "Lu": 41
+      },
+      "steps": {},
+      "skills": [
+        "Malaques",
+        "-",
+        "Mamudo",
+        "Marin Karin",
+        "Zandyne",
+        "Malaquadyne",
+        "-",
+        "Bloody Honeymoon",
+        "Dark Verdict",
+        "-",
+        "Grand Cross"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Charon",
+    "game": "Persona 2",
+    "arcana": "Death",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------xr-ss",
+      "stats": {
+        "St": 30,
+        "Ma": 34,
+        "En": 45,
+        "Ag": 35,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Zandyne",
+        "-",
+        "-",
+        "Mahama",
+        "Mamudo",
+        "Grydyne",
+        "-",
+        "Magic Seal",
+        "Megidola"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Odysseus",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------nx-n-ss-ss",
+      "stats": {
+        "St": 9,
+        "Ma": 5,
+        "En": 7,
+        "Ag": 8,
+        "Lu": 6
+      },
+      "steps": {},
+      "skills": [
+        "Garu",
+        "-",
+        "Illuzone",
+        "Ninety Nine Needles",
+        "-",
+        "Invitation to Sleep",
+        "-",
+        "Maha Garu",
+        "Soothing Melody"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Shax",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "SxSxSxn-x---ss-ss",
+      "stats": {
+        "St": 11,
+        "Ma": 10,
+        "En": 17,
+        "Ag": 19,
+        "Lu": 10
+      },
+      "steps": {},
+      "skills": [
+        "Bufu",
+        "War Cry",
+        "Zio",
+        "-",
+        "-",
+        "Sleeping Spell",
+        "-",
+        "Bufula",
+        "Dekaja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kabandha",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xn-----ss-ss",
+      "stats": {
+        "St": 18,
+        "Ma": 22,
+        "En": 24,
+        "Ag": 19,
+        "Lu": 16
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Feral Bite",
+        "-",
+        "Malaqua",
+        "-",
+        "Makarakarn",
+        "Waterspout",
+        "Bash",
+        "Malaques"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Barbatos",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------xr---ss-ss",
+      "stats": {
+        "St": 30,
+        "Ma": 28,
+        "En": 38,
+        "Ag": 33,
+        "Lu": 34
+      },
+      "steps": {},
+      "skills": [
+        "Zanma",
+        "-",
+        "Magnadyne",
+        "Triple Down",
+        "-",
+        "Confusing Dance",
+        "-",
+        "Sharpshoot",
+        "Earth's Anger",
+        "Great Magnus"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Adramelech",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------xr-ss",
+      "stats": {
+        "St": 44,
+        "Ma": 42,
+        "En": 52,
+        "Ag": 50,
+        "Lu": 43
+      },
+      "steps": {},
+      "skills": [
+        "Feral Claw",
+        "Posumudi",
+        "Blow a Kiss",
+        "-",
+        "Magarudyne",
+        "Grydyne",
+        "-",
+        "Dark Verdict",
+        "Megidola"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Prometheus",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "sssss-----x-nn-nn",
+      "stats": {
+        "St": 48,
+        "Ma": 55,
+        "En": 54,
+        "Ag": 45,
+        "Lu": 48
+      },
+      "steps": {},
+      "skills": [
+        "Zandyne",
+        "-",
+        "Magic Seal",
+        "Ninety Nine Needles",
+        "-",
+        "Maka Kaja",
+        "Baptism by Thunder",
+        "Wiseman Snap",
+        "Magdyne",
+        "-",
+        "Dragon Cross"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Azazel",
+    "game": "Persona 2",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----ddddddddddnn",
+      "stats": {
+        "St": 75,
+        "Ma": 71,
+        "En": 74,
+        "Ag": 72,
+        "Lu": 67
+      },
+      "steps": {},
+      "skills": [
+        "Heat Wave",
+        "Devil's Smile",
+        "-",
+        "Trial of Darkness",
+        "Hypnotic Wave",
+        "Anger of the Earth",
+        "-",
+        "Guillotine Fake",
+        "Chaos Element"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Poltergeist",
+    "game": "Persona 2",
+    "arcana": "Devil",
+    "level": 8,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------xn-ss",
+      "stats": {
+        "St": 2,
+        "Ma": 2,
+        "En": 2,
+        "Ag": 3,
+        "Lu": 2
+      },
+      "steps": {},
+      "skills": [
+        "Illuzone",
+        "Posumudi",
+        "-",
+        "Zan",
+        "-",
+        "Rakukaja",
+        "-",
+        "Bash",
+        "Gry",
+        "-",
+        "Hellish War"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Surt",
+    "game": "Persona 2",
+    "arcana": "Devil",
+    "level": 39,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----rx-----ss-ss",
+      "stats": {
+        "St": 39,
+        "Ma": 33,
+        "En": 18,
+        "Ag": 34,
+        "Lu": 31
+      },
+      "steps": {},
+      "skills": [
+        "Flame Cut",
+        "Hellfire",
+        "Maragion",
+        "-",
+        "Patra",
+        "-",
+        "Fiery Fury",
+        "Mamudo",
+        "Agidyne",
+        "-",
+        "Ragnarok",
+        "Hellish War"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Beelzebub",
+    "game": "Persona 2",
+    "arcana": "Devil",
+    "level": 58,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------xr-ss",
+      "stats": {
+        "St": 35,
+        "Ma": 59,
+        "En": 54,
+        "Ag": 38,
+        "Lu": 45
+      },
+      "steps": {},
+      "skills": [
+        "Ziodyne",
+        "Grydyne",
+        "Mamudo",
+        "-",
+        "Megidola",
+        "Mudoon",
+        "-",
+        "Thunder Baptism",
+        "Recarmdra",
+        "-",
+        "Hellish War"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Lucifer",
+    "game": "Persona 2",
+    "arcana": "Devil",
+    "level": 99,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "ssssssssssssnnsnn",
+      "stats": {
+        "St": 82,
+        "Ma": 81,
+        "En": 87,
+        "Ag": 80,
+        "Lu": 77
+      },
+      "steps": {},
+      "skills": [
+        "Dark Verdict",
+        "Omega Cluster",
+        "Asteroid Bomb",
+        "Cursed Name",
+        "Megidolaon",
+        "-",
+        "-",
+        "Another Dimension",
+        "Photon Cannon",
+        "-",
+        "Hellish War",
+        "Armageddon"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kanaloa",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 27,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------n-----nn-ss",
+      "stats": {
+        "St": 21,
+        "Ma": 27,
+        "En": 19,
+        "Ag": 17,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Skewer",
+        "Waterspout",
+        "-",
+        "Media",
+        "-",
+        "Bash",
+        "-",
+        "Malaques",
+        "Recarm",
+        "Wondrous Aques"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Loki",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 36,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "r---r-------nn-nn",
+      "stats": {
+        "St": 27,
+        "Ma": 24,
+        "En": 29,
+        "Ag": 36,
+        "Lu": 27
+      },
+      "steps": {},
+      "skills": [
+        "Zionga",
+        "Bufula",
+        "Hypnotic Waves",
+        "-",
+        "Marin Karin",
+        "Venom Needle",
+        "-",
+        "Bufudyne",
+        "Magic Seal",
+        "-",
+        "Ragnarok"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Aeshma",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 42,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nn-ss",
+      "stats": {
+        "St": 30,
+        "Ma": 33,
+        "En": 38,
+        "Ag": 32,
+        "Lu": 34
+      },
+      "steps": {},
+      "skills": [
+        "Malaques",
+        "Balzac",
+        "Aquadyne",
+        "-",
+        "Magic Seal",
+        "Mirage",
+        "-",
+        "Malaquadyne",
+        "Mamudo"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Seker",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 50,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "SxSxS---x---sn-nn",
+      "stats": {
+        "St": 36,
+        "Ma": 37,
+        "En": 42,
+        "Ag": 45,
+        "Lu": 39
+      },
+      "steps": {},
+      "skills": [
+        "Magnadyne",
+        "-",
+        "Assault Dive",
+        "Mudoon",
+        "Mamagnadyne",
+        "-",
+        "Wing Flap",
+        "Earth's Anger",
+        "Stagnant Air"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hastur",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 62,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "xxxxxrrrrrrrrrrrr",
+      "stats": {
+        "St": 46,
+        "Ma": 60,
+        "En": 64,
+        "Ag": 48,
+        "Lu": 41
+      },
+      "steps": {},
+      "skills": [
+        "Stagnant Air",
+        "Curse",
+        "Mudoonn",
+        "-",
+        "Trial of Darkness",
+        "-",
+        "Omega Cluster",
+        "Aquary Tide",
+        "Chaos Element"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Seth",
+    "game": "Persona 2",
+    "arcana": "Tower",
+    "level": 68,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------n-----nn-ss",
+      "stats": {
+        "St": 49,
+        "Ma": 62,
+        "En": 66,
+        "Ag": 50,
+        "Lu": 44
+      },
+      "steps": {},
+      "skills": [
+        "Straight Slash",
+        "Aquadyne",
+        "-",
+        "Mudoon",
+        "Makakaja",
+        "Icy Fury",
+        "-",
+        "Fear Torrent",
+        "Dark Verdict"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Longma",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 12,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 9,
+        "Ma": 14,
+        "En": 11,
+        "Ag": 8,
+        "Lu": 5
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Mirage Breath",
+        "Kotoludi",
+        "-",
+        "Posumudi",
+        "Ice Breath",
+        "-",
+        "Samakaja",
+        "Recarm"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Ryume",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 12,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 9,
+        "Ma": 14,
+        "En": 11,
+        "Ag": 8,
+        "Lu": 5
+      },
+      "steps": {},
+      "skills": [
+        "Aqua",
+        "Mirage Breath",
+        "Kotoludi",
+        "-",
+        "Blizzard Breath",
+        "Posumudi",
+        "-",
+        "Sama Kaja",
+        "Recarm",
+        "-",
+        "Sindu Mystery"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Otohime",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 21,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-----xd-----ss-ss",
+      "stats": {
+        "St": 13,
+        "Ma": 21,
+        "En": 22,
+        "Ag": 14,
+        "Lu": 13
+      },
+      "steps": {},
+      "skills": [
+        "Needle Rush",
+        "Aques",
+        "Mirage Breath",
+        "-",
+        "Dream Needle",
+        "Diarama",
+        "-",
+        "Malaques",
+        "Ice Breath"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Culebre",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 24,
+        "Ma": 26,
+        "En": 21,
+        "Ag": 23,
+        "Lu": 21
+      },
+      "steps": {},
+      "skills": [
+        "Feral Bite",
+        "War Cry",
+        "Waterspout",
+        "-",
+        "-",
+        "Ice Breath",
+        "-",
+        "Wing Flap",
+        "Stun Bite"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Kerepres",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 29,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 24,
+        "Ma": 26,
+        "En": 21,
+        "Ag": 23,
+        "Lu": 21
+      },
+      "steps": {},
+      "skills": [
+        "Bite",
+        "Roar",
+        "-",
+        "Acid Rain",
+        "-",
+        "Blizzard Breath",
+        "-",
+        "Wingbeat",
+        "Paralyzing Bite"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Taksaka",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 43,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "ssssssssssxsnnsnn",
+      "stats": {
+        "St": 34,
+        "Ma": 38,
+        "En": 34,
+        "Ag": 35,
+        "Lu": 30
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "-",
+        "Venom Bite",
+        "Dust Cloud",
+        "-",
+        "Firestorm",
+        "Grydyne",
+        "Photon Cannon",
+        "Makarakarn"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Vritra",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 56,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 47,
+        "Ma": 46,
+        "En": 46,
+        "Ag": 42,
+        "Lu": 42
+      },
+      "steps": {},
+      "skills": [
+        "Feral Bite",
+        "-",
+        "Poison Breath",
+        "Ziodyne",
+        "-",
+        "High Pressure",
+        "-",
+        "Omega Cluster",
+        "Stagnant Air"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Wong Long",
+    "game": "Persona 2",
+    "arcana": "Strength",
+    "level": 68,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 65,
+        "Ma": 67,
+        "En": 52,
+        "Ag": 46,
+        "Lu": 50
+      },
+      "steps": {},
+      "skills": [
+        "Fire Breath",
+        "Transfixion",
+        "Blizzard Breath",
+        "-",
+        "Tetraja",
+        "Taru Kaja",
+        "-",
+        "Violent Rage",
+        "Sama Recarm"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Demeter",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 31,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "------------nn-ss",
+      "stats": {
+        "St": 20,
+        "Ma": 21,
+        "En": 28,
+        "Ag": 27,
+        "Lu": 26
+      },
+      "steps": {},
+      "skills": [
+        "Needle Rush",
+        "Diarama",
+        "-",
+        "Mamagnara",
+        "-",
+        "Mirage",
+        "-",
+        "Marin Karin",
+        "Magnadyne",
+        "Ultra Freila"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Njord",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 38,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "ssssswwwwwww--w--",
+      "stats": {
+        "St": 31,
+        "Ma": 31,
+        "En": 26,
+        "Ag": 27,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Wind Slash",
+        "Dormina",
+        "Recarm",
+        "Twin Slash",
+        "Me Patra",
+        "-",
+        "-",
+        "Windy Fury",
+        "Dekaja"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Hunab Ku",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 46,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------xnSSSss-ss",
+      "stats": {
+        "St": 36,
+        "Ma": 39,
+        "En": 35,
+        "Ag": 37,
+        "Lu": 36
+      },
+      "steps": {},
+      "skills": [
+        "Magnadyne",
+        "Balzacaia",
+        "-",
+        "Mamagnadyne",
+        "-",
+        "Earth's Anger",
+        "Diarahan",
+        "Recarmdra",
+        "Magic Seal"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Mucalinda",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 54,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "wwwwwSSSSSSSSSSSS",
+      "stats": {
+        "St": 41,
+        "Ma": 42,
+        "En": 49,
+        "Ag": 44,
+        "Lu": 39
+      },
+      "steps": {},
+      "skills": [
+        "Aquadyne",
+        "Ice Breath",
+        "-",
+        "Makarakarn",
+        "Malaquadyne",
+        "-",
+        "Megidola",
+        "Samarecarm",
+        "Trafuri"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Seiryu",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 58,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "-------nw-r-ss-ss",
+      "stats": {
+        "St": 43,
+        "Ma": 52,
+        "En": 49,
+        "Ag": 42,
+        "Lu": 45
+      },
+      "steps": {},
+      "skills": [
+        "Feral Bite",
+        "Garudyne",
+        "-",
+        "Demonic Breath",
+        "Magarudyne",
+        "Mafui",
+        "-",
+        "Hurricane",
+        "Makakaja",
+        "-",
+        "Death Spirit"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Ouroboros",
+    "game": "Persona 2",
+    "arcana": "World",
+    "level": 62,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": "--x-xTTTTSSSss-ss",
+      "stats": {
+        "St": 48,
+        "Ma": 55,
+        "En": 49,
+        "Ag": 48,
+        "Lu": 47
+      },
+      "steps": {},
+      "skills": [
+        "Mirage Breath",
+        "Skewer",
+        "Poison Breath",
+        "Hieroglyphein",
+        "-",
+        "Recarmdra",
+        "-",
+        "Frenzy",
+        "Demonic Breath"
+      ]
+    }
+  }
+]

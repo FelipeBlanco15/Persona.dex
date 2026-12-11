@@ -1,0 +1,35 @@
+[
+  {"id": 0, "name": "Kamakura Gongorou", "name_ocidental": "Karma", "game": "Persona 1", "arcana": "Fool", "level": 61, "user": "Não informado"},
+  {"id": 0, "name": "Narukami", "name_ocidental": "Nari", "game": "Persona 1", "arcana": "Fool", "level": 47, "user": "Não informado"},
+  {"id": 0, "name": "Tenjiku Tokubei", "name_ocidental": "Tenji", "game": "Persona 1", "arcana": "Fool", "level": 30, "user": "Não informado"},
+
+  {"id": 0, "name": "Fuutai", "name_ocidental": "Hellcat", "game": "Persona 1", "arcana": "Hermit", "level": 16, "user": "Não informado"},
+  {"id": 0, "name": "Aonbharr", "name_ocidental": "Stalios", "game": "Persona 1", "arcana": "Hermit", "level": 25, "user": "Não informado"},
+  {"id": 0, "name": "Byakko", "name_ocidental": "Frost", "game": "Persona 1", "arcana": "Hermit", "level": 39, "user": "Não informado"},
+
+  {"id": 0, "name": "Cerberus", "name_ocidental": "Cerebus", "game": "Persona 1", "arcana": "Fortune", "level": 40, "user": "Não informado"},
+
+  {"id": 0, "name": "Nemhain", "name_ocidental": "Talon", "game": "Persona 1", "arcana": "Justice", "level": 8, "user": "Persona inicial de Hidehiko Uesugi"},
+  {"id": 0, "name": "Triglav", "name_ocidental": "Dark Rider", "game": "Persona 1", "arcana": "Justice", "level": 19, "user": "Não informado"},
+  {"id": 0, "name": "Macha", "name_ocidental": "Mach", "game": "Persona 1", "arcana": "Justice", "level": 28, "user": "Não informado"},
+  {"id": 0, "name": "Verethragna", "name_ocidental": "Region", "game": "Persona 1", "arcana": "Justice", "level": 37, "user": "Não informado"},
+  {"id": 0, "name": "Morrigan", "name_ocidental": "Morie", "game": "Persona 1", "arcana": "Justice", "level": 46, "user": "Não informado"},
+  {"id": 0, "name": "Tyr", "name_ocidental": "Darkside", "game": "Persona 1", "arcana": "Justice", "level": 54, "user": "Não informado"},
+  {"id": 0, "name": "Bishamonten", "name_ocidental": "Bushido", "game": "Persona 1", "arcana": "Justice", "level": 66, "user": "Não informado"},
+  {"id": 0, "name": "Pallas Athena", "name_ocidental": "Athena", "game": "Persona 1", "arcana": "Justice", "level": 90, "user": "Não informado"},
+
+  {"id": 0, "name": "Barbatos", "name_ocidental": "", "game": "Persona 1", "arcana": "Hanged Man", "level": null, "user": "Não informado"},
+
+  {"id": 0, "name": "Anubis", "name_ocidental": "", "game": "Persona 1", "arcana": "Temperance", "level": null, "user": "Não informado"},
+  {"id": 0, "name": "Genbu", "name_ocidental": "", "game": "Persona 1", "arcana": "Temperance", "level": null, "user": "Não informado"},
+
+  {"id": 0, "name": "Janus", "name_ocidental": "", "game": "Persona 1", "arcana": "Star", "level": null, "user": "Não informado"},
+
+  {"id": 0, "name": "Bennu", "name_ocidental": "", "game": "Persona 1", "arcana": "Sun", "level": null, "user": "Não informado"},
+  {"id": 0, "name": "Vidofnir", "name_ocidental": "", "game": "Persona 1", "arcana": "Sun", "level": null, "user": "Não informado"},
+  {"id": 0, "name": "Yatagarasu", "name_ocidental": "", "game": "Persona 1", "arcana": "Sun", "level": null, "user": "Não informado"},
+  {"id": 0, "name": "Suzaku", "name_ocidental": "", "game": "Persona 1", "arcana": "Sun", "level": null, "user": "Não informado"},
+  {"id": 0, "name": "Garuda", "name_ocidental": "", "game": "Persona 1", "arcana": "Sun", "level": null, "user": "Não informado"},
+
+  {"id": 0, "name": "Succubus", "name_ocidental": "Succubus", "game": "Persona 1", "arcana": "Moon", "level": 53, "user": "Não informado"}
+]

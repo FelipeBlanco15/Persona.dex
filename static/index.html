@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persona Dex</title>
+  
+<style>
+    :root {
+      --gold: #c4a66a;
+      --dark: #101321;
+      --panel: #191e30;
+      --panel-hover: #242c43;
+      --blue: #303b60;
+      --text: #e8e8ed;
+      --muted: #9299ad;
+      --border: #343b50;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--dark);
+      color: var(--text);
+    }
+
+    /* CABEÇALHO */
+
+    header {
+      background: #171c2d;
+      padding: 1.2rem 1.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      color: var(--gold);
+      font-size: 1.7rem;
+      letter-spacing: 3px;
+    }
+
+    /* PESQUISA E FILTROS */
+
+    .controls {
+      display: flex;
+      gap: .6rem;
+      flex-wrap: wrap;
+    }
+
+    input, select {
+      padding: .7rem .9rem;
+      background: #222940;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      font-size: .95rem;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--gold);
+    }
+
+    input::placeholder {
+      color: var(--muted);
+    }
+
+    /* CATÁLOGO */
+
+    main {
+      padding: 1.8rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    /* CARTÕES */
+
+    .card {
+      background: var(--panel);
+      border-radius: 3px;
+      padding: 1.2rem;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      transition: background .15s, border-color .15s;
+    }
+
+    .card:hover {
+      background: var(--panel-hover);
+      border-color: var(--gold);
+    }
+
+    .card .num {
+      color: var(--gold);
+      font-family: monospace;
+      font-size: .8rem;
+    }
+
+    .card h2 {
+      margin: .6rem 0;
+      font-family: Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: normal;
+      color: var(--text);
+    }
+
+    /* ETIQUETAS */
+
+    .tag {
+      display: inline-block;
+      font-size: .75rem;
+      padding: .3rem .6rem;
+      border-radius: 2px;
+      background: var(--blue);
+      color: #d9dce8;
+      border: 1px solid #414b6b;
+      margin-right: .3rem;
+      margin-top: .3rem;
+    }
+
+    /* DETALHES DA PERSONA */
+
+    .detail-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 18, .85);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 100;
+    }
+
+    .detail-overlay.open {
+      display: flex;
+    }
+
+    .detail {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 3px;
+      padding: 2rem;
+      max-width: 460px;
+      width: 100%;
+    }
+
+    .detail button {
+      margin-top: 1rem;
+      background: var(--blue);
+      color: var(--text);
+      border: 1px solid var(--gold);
+      padding: .7rem 1.2rem;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .detail button:hover {
+      background: #3b496e;
+    }
+
+    /* RESULTADOS VAZIOS */
+
+    .empty {
+      color: var(--muted);
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 3rem;
+    }
+
+    /* RESPONSIVIDADE */
+
+    @media (max-width: 600px) {
+      header {
+        padding: 1rem;
+      }
+
+      header h1 {
+        font-size: 1.35rem;
+      }
+
+      .controls {
+        width: 100%;
+      }
+
+      .controls input,
+      .controls select {
+        width: 100%;
+      }
+
+      main {
+        padding: 1rem;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      }
+    }
+
+
+    .card .alt {
+      margin: 0 0 .5rem;
+      font-size: .85rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .card .meta {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      margin: .4rem 0;
+    }
+
+    .card .level {
+      color: var(--gold);
+      font-family: monospace;
+      font-size: .9rem;
+    }
+
+    .card {
+  border-top: 3px solid var(--accent, var(--gold));
+}
+
+.detail {
+  border-top: 3px solid var(--accent, var(--gold));
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.card .alt {
+  margin: 0 0 .5rem;
+  font-size: .85rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.card .meta {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: .4rem 0;
+}
+
+.card .level {
+  color: var(--gold);
+  font-family: monospace;
+  font-size: .9rem;
+}
+
+.stats {
+  margin: 1rem 0;
+  display: grid;
+  gap: .4rem;
+}
+
+.stat {
+  display: grid;
+  grid-template-columns: 90px 1fr 32px;
+  align-items: center;
+  gap: .5rem;
+  font-size: .85rem;
+}
+
+.barra {
+  height: 6px;
+  background: #2c3450;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.barra div {
+  height: 100%;
+  background: var(--accent, var(--gold));
+}
+
+.skills {
+  margin-top: 1rem;
+  font-size: .85rem;
+}
+
+.skills .tag {
+  margin-top: .4rem;
+}
+
+</style>
+
+</head>
+<body>
+  <header>
+    <h1>PERSONA DEX</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Buscar persona...">
+      <select id="gameFilter"><option value="">Todos os jogos</option></select>
+      <select id="arcanaFilter"><option value="">Todos os arcanos</option></select>
+    </div>
+  </header>
+
+  <main id="grid"></main>
+
+  <div class="detail-overlay" id="overlay">
+    <div class="detail" id="detail"></div>
+  </div>
+
+  <script>
+    const grid = document.getElementById("grid");
+    const search = document.getElementById("search");
+    const gameFilter = document.getElementById("gameFilter");
+    const arcanaFilter = document.getElementById("arcanaFilter");
+    const overlay = document.getElementById("overlay");
+    const detail = document.getElementById("detail");
+
+    const pad = n => String(n).padStart(3, "0");
+
+    async function loadFilters() {
+      const [games, arcanas] = await Promise.all([
+        fetch("/api/games").then(r => r.json()),
+        fetch("/api/arcanas").then(r => r.json()),
+      ]);
+      games.forEach(g => gameFilter.insertAdjacentHTML("beforeend", `<option>${g}</option>`));
+      arcanas.forEach(a => arcanaFilter.insertAdjacentHTML("beforeend", `<option>${a}</option>`));
+    }
+
+    const ARCANA_COR = {
+  Fool: "#8fa3c0", Magician: "#c46ad6", Priestess: "#6aa7e0", Empress: "#e07ab0",
+  Emperor: "#d35a4a", Hierophant: "#c9a24a", Lovers: "#e8a0c8", Chariot: "#5fb3a1",
+  Justice: "#e0c060", Hermit: "#7a8fa6", Fortune: "#e0a040", Strength: "#d98c4a",
+  "Hanged Man": "#6b7fb8", Death: "#7a7a88", Temperance: "#70c8a0", Devil: "#b33a3a",
+  Tower: "#c04a3a", Star: "#8ec8f0", Moon: "#a0a8e0", Sun: "#f0c040", Judgement: "#d8d0b0",
+  World: "#50b0c8", Aeon: "#c0c8d8", Hunger: "#8a5a6a"
+    
+    };
+
+    async function loadPersonas() {
+      const params = new URLSearchParams();
+      if (search.value) params.set("q", search.value);
+      if (gameFilter.value) params.set("game", gameFilter.value);
+      if (arcanaFilter.value) params.set("arcana", arcanaFilter.value);
+
+      const res = await fetch("/api/personas?" + params);
+      const { results } = await res.json();
+
+      if (results.length === 0) {
+        grid.innerHTML = `<p class="empty">Nenhuma persona encontrada.</p>`;
+        return;
+      }
+
+      grid.innerHTML = results.map(p => `
+        <div class="card" data-id="${p.id}">
+          <div class="num">#${pad(p.id)}</div>
+          <h2>${p.name}</h2>
+          ${p.name_ocidental ? `<p class="alt">${p.name_ocidental}</p>` : ""}
+          <div class="meta">
+            <span class="level">Nv. ${p.level ?? "—"}</span>
+            <span class="tag">${p.arcana}</span>
+          </div>
+          <span class="tag">${p.game}</span>
+        </div>
+      `).join("");
+    }
+
+  const STAT_NOMES = { St: "Força", Ma: "Magia", En: "Resistência", Ag: "Agilidade", Lu: "Sorte" };
+
+async function showDetail(id) {
+  const p = await fetch(`/api/personas/${id}`).then(r => r.json());
+  const d = p.detalhes;
+
+  const stats = d ? Object.entries(d.stats).map(([k, v]) => `
+    <div class="stat">
+      <span>${STAT_NOMES[k]}</span>
+      <div class="barra"><div style="width:${Math.min(v, 100)}%"></div></div>
+      <b>${v}</b>
+    </div>`).join("") : "";
+
+  const skills = d ? Object.keys(d.skills).slice(0, 8)
+    .map(s => `<span class="tag">${s}</span>`).join("") : "";
+
+  detail.style.setProperty("--accent", ARCANA_COR[p.arcana] || "#c4a66a");
+  detail.innerHTML = `
+    <div class="num">#${pad(p.id)}</div>
+    <h2>${p.name}</h2>
+    ${p.name_ocidental ? `<p class="alt">${p.name_ocidental}</p>` : ""}
+    <p><strong>Jogo:</strong> ${p.game}</p>
+    <p><strong>Arcano:</strong> ${p.arcana}</p>
+    <p><strong>Nível:</strong> ${p.level ?? "—"}</p>
+    <p><strong>Usuário:</strong> ${p.user}</p>
+    ${stats ? `<div class="stats">${stats}</div>` : ""}
+    ${skills ? `<div class="skills"><strong>Skills:</strong><br>${skills}</div>` : ""}
+    <button id="close">Fechar</button>
+  `;
+  overlay.classList.add("open");
+  document.getElementById("close").onclick = () => overlay.classList.remove("open");
+}
+    grid.addEventListener("click", e => {
+      const card = e.target.closest(".card");
+      if (card) showDetail(card.dataset.id);
+    });
+
+    overlay.addEventListener("click", e => {
+      if (e.target === overlay) overlay.classList.remove("open");
+    });
+
+    search.addEventListener("input", loadPersonas);
+    gameFilter.addEventListener("change", loadPersonas);
+    arcanaFilter.addEventListener("change", loadPersonas);
+
+    loadFilters().then(loadPersonas);
+    grid.innerHTML = results.map(p => `
+  <div class="card" data-id="${p.id}" style="--accent:${ARCANA_COR[p.arcana] || '#c4a66a'}">
+    <div class="num">#${pad(p.id)}</div>
+    <h2>${p.name}</h2>
+    ${p.name_ocidental ? `<p class="alt">${p.name_ocidental}</p>` : ""}
+    <div class="meta">
+      <span class="level">Nv. ${p.level ?? "—"}</span>
+      <span class="tag">${p.arcana}</span>
+    </div>
+    <span class="tag">${p.game}</span>
+  </div>
+`).join("");
+  </script>
+</body>
+</html> 

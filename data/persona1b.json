@@ -1,0 +1,727 @@
+[
+  {
+    "id": 0,
+    "name": "Kamakura Gongorou",
+    "name_ocidental": "Karma",
+    "game": "Persona 1",
+    "arcana": "Fool",
+    "level": 61,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 51,
+        "Ma": 49,
+        "En": 47,
+        "Ag": 48,
+        "Lu": 48
+      },
+      "steps": {},
+      "skills": [
+        "Drumroll Punch",
+        "Maragidyne",
+        "Sonic Bullet",
+        "Maeiha",
+        "Makouha",
+        "Megidolaon"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Narukami",
+    "name_ocidental": "Nari",
+    "game": "Persona 1",
+    "arcana": "Fool",
+    "level": 47,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 43,
+        "Ma": 40,
+        "En": 39,
+        "Ag": 38,
+        "Lu": 45
+      },
+      "steps": {},
+      "skills": [
+        "Gentle Wave",
+        "Mabufudyne",
+        "Mahama",
+        "Mamudo",
+        "Maziodyne",
+        "Viper Smash"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Tenjiku Tokubei",
+    "name_ocidental": "Tenji",
+    "game": "Persona 1",
+    "arcana": "Fool",
+    "level": 30,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 25,
+        "Ma": 34,
+        "En": 29,
+        "Ag": 31,
+        "Lu": 32
+      },
+      "steps": {},
+      "skills": [
+        "Sweet Trap",
+        "Quikka",
+        "Mamagnara",
+        "Makakaja",
+        "Samarecarm",
+        "Fire Breath"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Fuutai",
+    "name_ocidental": "Hellcat",
+    "game": "Persona 1",
+    "arcana": "Hermit",
+    "level": 16,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 15,
+        "Ma": 22,
+        "En": 27,
+        "Ag": 18,
+        "Lu": 9
+      },
+      "steps": {},
+      "skills": [
+        "Bufula",
+        "Garu",
+        "Panic Voice",
+        "Stone Claw",
+        "-",
+        "Mighty Wave"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Aonbharr",
+    "name_ocidental": "Stalios",
+    "game": "Persona 1",
+    "arcana": "Hermit",
+    "level": 25,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooooo",
+      "resists": null,
+      "stats": {
+        "St": 20,
+        "Ma": 29,
+        "En": 44,
+        "Ag": 23,
+        "Lu": 13
+      },
+      "steps": {},
+      "skills": [
+        "Maragi",
+        "Alsanga",
+        "Magnara",
+        "Traesto",
+        "Eastern Impact",
+        "Virus Claw"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Byakko",
+    "name_ocidental": "Frost",
+    "game": "Persona 1",
+    "arcana": "Hermit",
+    "level": 39,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-ooooo",
+      "resists": null,
+      "stats": {
+        "St": 28,
+        "Ma": 40,
+        "En": 55,
+        "Ag": 30,
+        "Lu": 21
+      },
+      "steps": {},
+      "skills": [
+        "Poison Claw",
+        "Garula",
+        "Estoma",
+        "Bind Voice",
+        "Magarula",
+        "Stone Bite"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Cerberus",
+    "name_ocidental": "Cerebus",
+    "game": "Persona 1",
+    "arcana": "Fortune",
+    "level": 40,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 31,
+        "Ma": 29,
+        "En": 55,
+        "Ag": 30,
+        "Lu": 21
+      },
+      "steps": {},
+      "skills": [
+        "Venom Bite",
+        "Wolvaan",
+        "Tetraja",
+        "Tackle",
+        "Recarm",
+        "Virus Claw"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Nemhain",
+    "name_ocidental": "Talon",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 8,
+    "user": "Persona inicial de Hidehiko Uesugi",
+    "detalhes": {
+      "inherits": "ooo-o--oo",
+      "resists": null,
+      "stats": {
+        "St": 7,
+        "Ma": 9,
+        "En": 15,
+        "Ag": 13,
+        "Lu": 12
+      },
+      "steps": {},
+      "skills": [
+        "Zan",
+        "Stun Needle",
+        "-",
+        "Mazan",
+        "-",
+        "Heavenly Cyclone"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Triglav",
+    "name_ocidental": "Dark Rider",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 19,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 12,
+        "Ma": 17,
+        "En": 25,
+        "Ag": 21,
+        "Lu": 17
+      },
+      "steps": {},
+      "skills": [
+        "Double Thrust",
+        "Zio",
+        "Mazio",
+        "-",
+        "Gokuraku Fall",
+        "Mazan"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Macha",
+    "name_ocidental": "Mach",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 28,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-o--oo",
+      "resists": null,
+      "stats": {
+        "St": 15,
+        "Ma": 20,
+        "En": 37,
+        "Ag": 32,
+        "Lu": 21
+      },
+      "steps": {},
+      "skills": [
+        "Zanma",
+        "Toxic Sting",
+        "Earthly Vortex",
+        "-",
+        "Mazanma",
+        "Zandyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Verethragna",
+    "name_ocidental": "Region",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 37,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 20,
+        "Ma": 25,
+        "En": 44,
+        "Ag": 39,
+        "Lu": 27
+      },
+      "steps": {},
+      "skills": [
+        "Gryva",
+        "Thunder Kick",
+        "Mazio",
+        "-",
+        "Magry",
+        "Eternal White"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Morrigan",
+    "name_ocidental": "Morie",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 46,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-o--oo",
+      "resists": null,
+      "stats": {
+        "St": 23,
+        "Ma": 28,
+        "En": 51,
+        "Ag": 46,
+        "Lu": 33
+      },
+      "steps": {},
+      "skills": [
+        "Wing Flap",
+        "-",
+        "Zandyne",
+        "-",
+        "Mazandyne",
+        "Burning Spear"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Tyr",
+    "name_ocidental": "Darkside",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 54,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 27,
+        "Ma": 32,
+        "En": 57,
+        "Ag": 52,
+        "Lu": 35
+      },
+      "steps": {},
+      "skills": [
+        "Lightning Kick",
+        "Western Blow",
+        "-",
+        "Zandyne",
+        "Magry",
+        "Binal Strike"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Bishamonten",
+    "name_ocidental": "Bushido",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 66,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 31,
+        "Ma": 36,
+        "En": 65,
+        "Ag": 60,
+        "Lu": 45
+      },
+      "steps": {},
+      "skills": [
+        "Grydyne",
+        "-",
+        "Magrydyne",
+        "Triple Slice",
+        "-",
+        "Ziodyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Pallas Athena",
+    "name_ocidental": "Athena",
+    "game": "Persona 1",
+    "arcana": "Justice",
+    "level": 90,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooooo--oo",
+      "resists": null,
+      "stats": {
+        "St": 41,
+        "Ma": 46,
+        "En": 83,
+        "Ag": 78,
+        "Lu": 59
+      },
+      "steps": {},
+      "skills": [
+        "Deathbound",
+        "-",
+        "Steel Wall",
+        "Ziodyne",
+        "Tarukaja",
+        "Mazandyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Barbatos",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Hanged Man",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 24,
+        "Ma": 29,
+        "En": 34,
+        "Ag": 60,
+        "Lu": 55
+      },
+      "steps": {},
+      "skills": [
+        "Paral Eyes",
+        "Luna Trap",
+        "Twinkle Punch",
+        "Pulinpa",
+        "Doronpa",
+        "Maeiha"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Anubis",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Temperance",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 36,
+        "Ma": 23,
+        "En": 51,
+        "Ag": 26,
+        "Lu": 17
+      },
+      "steps": {},
+      "skills": [
+        "Drumroll Punch",
+        "Alsanga",
+        "-",
+        "Dark Verdict",
+        "-",
+        "Recarmdra"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Genbu",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Temperance",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "-oooooooo",
+      "resists": null,
+      "stats": {
+        "St": 45,
+        "Ma": 32,
+        "En": 60,
+        "Ag": 33,
+        "Lu": 23
+      },
+      "steps": {},
+      "skills": [
+        "Ice Breath",
+        "Magnara",
+        "-",
+        "Gentle Wave",
+        "Makakaja",
+        "Mamagnara"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Janus",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Star",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oo-oooooo",
+      "resists": null,
+      "stats": {
+        "St": 20,
+        "Ma": 19,
+        "En": 20,
+        "Ag": 26,
+        "Lu": 18
+      },
+      "steps": {},
+      "skills": [
+        "Magna",
+        "Spin Kick",
+        "Eternal White",
+        "Eternal Black",
+        "Magarula",
+        "Maragion"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Bennu",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Sun",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooooo",
+      "resists": null,
+      "stats": {
+        "St": 14,
+        "Ma": 7,
+        "En": 9,
+        "Ag": 31,
+        "Lu": 16
+      },
+      "steps": {},
+      "skills": [
+        "Beak",
+        "Maragi",
+        "-",
+        "Magaru",
+        "Agilao",
+        "Fire Breath"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Vidofnir",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Sun",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 21,
+        "Ma": 13,
+        "En": 19,
+        "Ag": 43,
+        "Lu": 28
+      },
+      "steps": {},
+      "skills": [
+        "Bufu",
+        "Mabufu",
+        "-",
+        "Spike Claw",
+        "Magarula",
+        "Bright Judgement"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Yatagarasu",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Sun",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": null,
+      "resists": null,
+      "stats": {
+        "St": 30,
+        "Ma": 22,
+        "En": 29,
+        "Ag": 56,
+        "Lu": 41
+      },
+      "steps": {},
+      "skills": [
+        "Beak",
+        "Magnara",
+        "Mamagnara",
+        "-",
+        "Dive",
+        "Mamagnadyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Suzaku",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Sun",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "o-ooooooo",
+      "resists": null,
+      "stats": {
+        "St": 37,
+        "Ma": 27,
+        "En": 36,
+        "Ag": 68,
+        "Lu": 53
+      },
+      "steps": {},
+      "skills": [
+        "Agilao",
+        "Wing Flap",
+        "Fire Breath",
+        "-",
+        "Liftoma",
+        "Maragidyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Garuda",
+    "name_ocidental": "",
+    "game": "Persona 1",
+    "arcana": "Sun",
+    "level": null,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "ooo-ooooo",
+      "resists": null,
+      "stats": {
+        "St": 49,
+        "Ma": 37,
+        "En": 52,
+        "Ag": 86,
+        "Lu": 71
+      },
+      "steps": {},
+      "skills": [
+        "Magarula",
+        "Spike Claw",
+        "Earthly Vortex",
+        "Garudyne",
+        "Death Claw",
+        "Magarudyne"
+      ]
+    }
+  },
+  {
+    "id": 0,
+    "name": "Succubus",
+    "name_ocidental": "Succubus",
+    "game": "Persona 1",
+    "arcana": "Moon",
+    "level": 53,
+    "user": "Não informado",
+    "detalhes": {
+      "inherits": "oooo---oo",
+      "resists": null,
+      "stats": {
+        "St": 26,
+        "Ma": 31,
+        "En": 34,
+        "Ag": 33,
+        "Lu": 39
+      },
+      "steps": {},
+      "skills": [
+        "Luna Trap",
+        "Dormina",
+        "Marin Karin",
+        "Mudoon",
+        "Makarakarn",
+        "Moon Shatterer"
+      ]
+    }
+  }
+]
